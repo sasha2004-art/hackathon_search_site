@@ -1,0 +1,2338 @@
+[
+ {
+  "title": "Олимпиада по биоинформатике 2027 — Генотек",
+  "dates": "15.02.2027–18.04.2027",
+  "deadline": "21.02.2027",
+  "deadlineSort": "2027-02-21",
+  "format": "Гибрид",
+  "category": "Авто / bioinformatics",
+  "audience": "Студенты любых вузов и направлений и молодые специалисты. К началу финала участнику должно исполниться 18 лет. Участие и",
+  "status": "open",
+  "prize": "₽1 000 000",
+  "prizeSort": 1000000.0,
+  "prizeNote": "Призовой фонд 1 000 000 ₽ после удержания НДФЛ: 1 место — 300 000 ₽, 2 место — 200 000 ₽, 3 место — 150 000 ₽, 4–10 места — по 50 000 ₽. Все 10 победителей и призеров получают дипл",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "соло",
+  "travel": "Нет данных",
+  "location": "Москва, Россия",
+  "note": "Олимпиада по биоинформатике для студентов и молодых специалистов: онлайн-отбор и полуфинал, затем очный финал в Москве. Участники решают задачи по алгоритмам, анализу данных, машинному обучению и исследовательским кейсам; призовой фонд 1 000 000 ₽ и преимущест",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://www.genotek.ru/bioinfcon/"
+   }
+  ],
+  "organizer": "ООО «Генотек» · АНО ВО «Центральный университет»",
+  "requirements": "См. сайт организатора",
+  "duration": "63 дн.",
+  "auto": true
+ },
+ {
+  "title": "AI4Life Hackathon: AI-driven drug discovery, January 2027",
+  "dates": "13.01.2027–14.01.2027",
+  "deadline": "27.12.2026",
+  "deadlineSort": "2026-12-27",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Участвовать могут студенты, PhD, постдоки, стартапы, компании и лаборатории; можно войти соло или командой до 4 человек.",
+  "status": "open",
+  "prize": "Денежный призовой пул будет объявлен позже (TBC); также упоминаются token prizes",
+  "prizeSort": 0,
+  "prizeNote": "поездка в Сингапур для победителей, оплата авиабилетов и проживания, бонусные Vecura compute credits, сертификат AI4Life и Vecura",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "1–4",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-хакатон по AI-дизайну лекарств: участники решают реальную задачу оптимизации KRAS-скаффолда на платформе Vecura. Сначала подаётся письменный план, затем проходит 48-часовой build; участие бесплатное, команды до 4 человек, победители представляют работу ",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://ai4life.net/hackathon"
+   }
+  ],
+  "organizer": "AI4Life",
+  "requirements": "См. сайт организатора",
+  "duration": "2 дн.",
+  "auto": true
+ },
+ {
+  "title": "BeachHack Season 8",
+  "dates": "30.11.2026–07.02.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-11-30",
+  "format": "Офлайн",
+  "category": "Авто / Undergraduate",
+  "audience": "Указаны категории: Undergraduate, Postgraduate, Engineering Students.",
+  "status": "ongoing",
+  "prize": "$11 000",
+  "prizeSort": 11000.0,
+  "prizeNote": "поддержка путешествий",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Поддержка путешествий",
+  "location": "Thrissur, India",
+  "note": "Очный хакатон в Триссуре для бакалавров, магистрантов и инженерных студентов; указан приз $11K и поддержка путешествий.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://www.hackathonradar.com/discover/with-travel-support"
+   }
+  ],
+  "organizer": "Christ College of Engineering, Irinjalakuda",
+  "requirements": "См. сайт организатора",
+  "duration": "70 дн.",
+  "auto": true
+ },
+ {
+  "title": "Hack Uttar Pradesh 2026",
+  "dates": "17.11.2026–17.01.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-11-17",
+  "format": "Гибрид",
+  "category": "Авто / Fintech",
+  "audience": "См. правила на сайте",
+  "status": "ongoing",
+  "prize": "$5 000",
+  "prizeSort": 5000.0,
+  "prizeNote": "поддержка путешествий",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Поддержка путешествий",
+  "location": "Kanpur, India",
+  "note": "Гибридный хакатон Riwa Creatives в Канпуре с темами финтеха, климатических технологий и социального влияния; указан приз $5K и поддержка путешествий.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://www.hackathonradar.com/discover/with-travel-support"
+   }
+  ],
+  "organizer": "Riwa Creatives",
+  "requirements": "См. сайт организатора",
+  "duration": "62 дн.",
+  "auto": true
+ },
+ {
+  "title": "Beyond Limits 2027",
+  "dates": "03.12.2026–24.04.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-12-03",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Соло-участники разрешены; команды сохраняют 100% прав на код, модели и дизайн.",
+  "status": "ongoing",
+  "prize": "₹450 000",
+  "prizeSort": 450000.0,
+  "prizeNote": "1-е место: Rs. 2,00,000 + прямая инженерная стажировка и приоритетные интервью + goodies box + хрустальный трофей и сертификат + 1-on-1 архитектурное менторство + International Dem",
+  "lang": "—",
+  "cost": "бесплатно",
+  "team": "1–4",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Международный онлайн-хакатон Beunwrapd по технологиям и продуктовым инновациям для разработчиков, дизайнеров, специалистов по кибербезопасности, AI-инженеров и студентов. Пять треков охватывают AI, DevTools, EdTech, Security и SaaS; команды 1–4 человека сохран",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://www.hackathonradar.com/database/hackathon/beyond-limits-2027-2026"
+   }
+  ],
+  "organizer": "Beunwrapd",
+  "requirements": "См. сайт организатора",
+  "duration": "143 дн.",
+  "auto": true
+ },
+ {
+  "title": "3 Day Startup 2027",
+  "dates": "22.01.2027–24.01.2027",
+  "deadline": "17.01.2027",
+  "deadlineSort": "2027-01-17",
+  "format": "Офлайн",
+  "category": "Авто / startup",
+  "audience": "Level: open; в тексте нет возрастных, студенческих или географических ограничений; визовые условия не указаны.",
+  "status": "open",
+  "prize": "€1 000",
+  "prizeSort": 1000.0,
+  "prizeNote": "Приз €1,000; распределение по местам и условия не указаны.",
+  "lang": "—",
+  "cost": "€35 per person",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Vallendar, Germany",
+  "note": "Трёхдневный entrepreneurship-хакатон 3 Day Startup @ WHU: двенадцать отобранных команд превращают идеи в стартап-концепции и работают над MVP. Участники получают воркшопы и менторство семи наставников из сети основателей, операторов и инвесторов, а в финале пр",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://hackathonhub.eu/events/3-day-startup-2027-vallendar-2027"
+   }
+  ],
+  "organizer": "Young Founders Network e.V.",
+  "requirements": "См. сайт организатора",
+  "duration": "3 дн.",
+  "auto": true
+ },
+ {
+  "title": "PICO Space Program: Build with AI Competition",
+  "dates": "18.11.2026–01.02.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-11-18",
+  "format": "Гибрид",
+  "category": "Авто / AI",
+  "audience": "Уровень open; глобальное соревнование; физический PICO-гарнитур не требуется, тестирование через эмулятор; треки для And",
+  "status": "ongoing",
+  "prize": "$50 000",
+  "prizeSort": 50000.0,
+  "prizeNote": "Призовой фонд $50,000 USD распределяется между победителями двух треков и бонусными наградами за best frontier model usage, agentic workflows и porting excellence. Участникам предо",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Поддержка путешествий",
+  "location": "Не указано",
+  "note": "Глобальный открытый конкурс разработчиков PICO Space Program: участники создают пространственные приложения для экосистемы PICO с помощью AI-агентов и PICO CLI, работая в треке Kotlin/Android или C#/Unity. Физический гарнитур не нужен, тестирование доступно в ",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://hackathonhub.eu/events/pico-space-program-build-with-ai-competition-2026"
+   }
+  ],
+  "organizer": "XR Bootcamp",
+  "requirements": "См. сайт организатора",
+  "duration": "76 дн.",
+  "auto": true
+ },
+ {
+  "title": "Overclock",
+  "dates": "05.11.2026–30.01.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-11-05",
+  "format": "Офлайн",
+  "category": "Авто / IoT",
+  "audience": "См. правила на сайте",
+  "status": "ongoing",
+  "prize": "$900",
+  "prizeSort": 900.0,
+  "prizeNote": "поддержка путешествий",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Поддержка путешествий",
+  "location": "Navi Mumbai, India",
+  "note": "Очный IoT-хакатон в Нави-Мумбаи от Agnel Charities Fr. C. Rodrigues Institute of Technology; указан приз $900 и поддержка путешествий.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://www.hackathonradar.com/discover/with-travel-support"
+   }
+  ],
+  "organizer": "Agnel Charities Fr. C. Rodrigues Institute of Technology, Vashi, Navi Mumbai",
+  "requirements": "См. сайт организатора",
+  "duration": "87 дн.",
+  "auto": true
+ },
+ {
+  "title": "Decentralize AI Hackathon by HackerNoon",
+  "dates": "02.06.2026–31.03.2027",
+  "deadline": "31.03.2027",
+  "deadlineSort": "2027-03-31",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Приглашены разработчики, исследователи и стартапы; можно участвовать несколько раз в любом из раундов.",
+  "status": "ongoing",
+  "prize": "$51 750",
+  "prizeSort": 51750.0,
+  "prizeNote": "Общий призовой фонд $51,750+, половина фонда присуждается в каждом раунде. Для участников предусмотрено $35,000 в AI compute credits; первые 500 участников получают $70 в Nosana cr",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Глобальный онлайн-хакатон HackerNoon по децентрализованному AI: участники публикуют блог с идеей, архитектурой или ранним прогрессом и строят решения для распределённых вычислений, open inference, постоянного хранения данных и data sovereignty. Есть два раунда",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://decentralizeai.tech/"
+   }
+  ],
+  "organizer": "HackerNoon",
+  "requirements": "См. сайт организатора",
+  "duration": "303 дн.",
+  "auto": true
+ },
+ {
+  "title": "ETHERLAKEN Sprints · AI Edition",
+  "dates": "22.01.2027–24.01.2027",
+  "deadline": "15.01.2027",
+  "deadlineSort": "2027-01-15",
+  "format": "Офлайн",
+  "category": "Авто / AI",
+  "audience": "Уровень open; не требуется быть программистом; команда не нужна, перед событием проводится матчинг.",
+  "status": "open",
+  "prize": "CHF 2 000",
+  "prizeSort": 2000.0,
+  "prizeNote": "Приз CHF 2,000.00; распределение по местам не указано.",
+  "lang": "—",
+  "cost": "бесплатно",
+  "team": "команда не требуется (matchmaking)",
+  "travel": "Нет данных",
+  "location": "Matten bei Interlaken, CH",
+  "note": "Первый ETHERLAKEN Sprint: выходные на кампусе ETHERLAKEN в Interlaken, где около 200 участников превращают реальные AI-кейсы швейцарских компаний в работающие решения. Событие открыто для 18+, не требует навыков программирования или своей команды — перед событ",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://hackathonhub.eu/events/etherlaken-sprints-ai-edition-matten-bei-interlaken-2027"
+   }
+  ],
+  "organizer": "sprintd",
+  "requirements": "См. сайт организатора",
+  "duration": "3 дн.",
+  "auto": true
+ },
+ {
+  "title": "NSM – AI for Science Hackathon 2027",
+  "dates": "15.01.2027–08.03.2027",
+  "deadline": "04.01.2027",
+  "deadlineSort": "2027-01-04",
+  "format": "Гибрид",
+  "category": "Авто / AI",
+  "audience": "Требуется подача проекта через онлайн-портал; приветствуются междисциплинарные команды; финальная демонстрация проходит ",
+  "status": "open",
+  "prize": "₹50 000",
+  "prizeSort": 50000.0,
+  "prizeNote": "1-е место — ₹25 000; 2-е — ₹15 000; 3-е — ₹10 000; победителям также положен специальный сюрприз, детали раскроют на финальной демонстрации.",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "2–5",
+  "travel": "Нет данных",
+  "location": "Pune, India",
+  "note": "Хакатон National Supercomputing Mission по применению AI, ML и высокопроизводительных вычислений (HPC) в научных исследованиях и технологиях. Участвуют студенты и исследователи естественных и инженерных дисциплин в командах 2–5 человек: сначала подают proposal",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://nsmindia.in/human-resource-development/nsm-ai-for-science-hackathon-2027/"
+   }
+  ],
+  "organizer": "National Supercomputing Mission (NSM)",
+  "requirements": "См. сайт организатора",
+  "duration": "53 дн.",
+  "auto": true
+ },
+ {
+  "title": "AI Vibecoding Hackathon 2027",
+  "dates": "21.02.2027–24.02.2027",
+  "deadline": "21.02.2027",
+  "deadlineSort": "2027-02-21",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Допускаются студенты, работающие профессионалы, безработные разработчики и самообученные участники. Соло-участники могут",
+  "status": "open",
+  "prize": "$8 000",
+  "prizeSort": 8000.0,
+  "prizeNote": "1-е место: US$5,000 наличными + US$5,000 AI-кредитов; 2-е место: US$2,000 наличными + US$2,000 AI-кредитов; 3-е место: US$1,000 наличными + US$1,000 AI-кредитов; 4–7-е места: финал",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "1–4",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Четырёхдневный онлайн-хакатон, где разработчики, дизайнеры и builders со всего мира создают рабочие приложения с помощью AI-инструментов программирования. Участники работают в командах над реальными пользовательскими проблемами, используя свежий репозиторий от",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://internshala.com/competitions/ai-vibecoding-hackathon/"
+   }
+  ],
+  "organizer": "Endangered Developers Foundation (EDF)",
+  "requirements": "См. сайт организатора",
+  "duration": "4 дн.",
+  "auto": true
+ },
+ {
+  "title": "SMU 13th Lee Kuan Yew Global Business Plan Competition (LKYGBPC)",
+  "dates": "18.11.2026–31.03.2027",
+  "deadline": "31.03.2027",
+  "deadlineSort": "2027-03-31",
+  "format": "Онлайн",
+  "category": "Авто / sustainability",
+  "audience": "Явных ограничений по гражданству, региону или резидентству в тексте нет.",
+  "status": "ongoing",
+  "prize": "SGD 2 500 000",
+  "prizeSort": 2500000.0,
+  "prizeNote": "Предлагается более 2,5 млн SGD в виде денежных и натуральных призов, инвестиций, грантов и поддержки; подача до 2027-01-31 даёт шанс на early bird perk.",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Международный бизнес-план конкурс для deep tech стартапов в сферах городских решений и устойчивости. Требуется, чтобы хотя бы один основатель был текущим студентом или недавним выпускником; доступны денежные и натуральные призы, инвестиции, гранты и поддержка.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hackathonhub.eu/events/smu-13th-lee-kuan-yew-global-business-plan-competition-lkygbpc-2026"
+   }
+  ],
+  "organizer": "Agorize; SMU IIE",
+  "requirements": "См. сайт организатора",
+  "duration": "134 дн.",
+  "auto": true
+ },
+ {
+  "title": "CloudFest Hackathon 2027",
+  "dates": "12.03.2027–14.03.2027",
+  "deadline": "10.01.2027",
+  "deadlineSort": "2027-01-10",
+  "format": "Офлайн",
+  "category": "Авто / hackathon",
+  "audience": "Участие рассчитано на около 110 человек из open-source мира, включая инженеров, продуктовых специалистов, дизайнеров, ис",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "бесплатное участие, бесплатное проживание, полное питание и напитки, бесплатный CloudFest Global community pass",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Rust, Germany",
+  "note": "CloudFest Hackathon 2027 — очный 10-й выпуск хакатона для участников open-source сообществ в Hotel Krønasår Europa-Park в Rust, Germany. Организаторы отбирают около 110 человек под подтверждённые проекты; публичная заявка открыта 7 декабря 2026 — 10 января 202",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://hackathon.cloudfest.com/faq-hackathon/"
+   }
+  ],
+  "organizer": "CloudFest Global",
+  "requirements": "См. сайт организатора",
+  "duration": "3 дн.",
+  "auto": true
+ },
+ {
+  "title": "Speed Demon II: Golden Gate Grand Prix, онлайн-хакатон по оптимизации кода",
+  "dates": "29.01.2027–01.02.2027",
+  "deadline": "29.01.2027",
+  "deadlineSort": "2027-01-29",
+  "format": "Онлайн",
+  "category": "Авто / code optimization",
+  "audience": "Команды 1–4 человека, ИИ-агенты в команде разрешены. Участникам из РФ выплата призов в рублях на карту или криптовалютой",
+  "status": "open",
+  "prize": "$36 100",
+  "prizeSort": 36100.0,
+  "prizeNote": "$36 100 — деньги и призы партнёров плюс бонусы для каждой команды. Хакатон от UK компании; участникам из РФ призы выплачиваются на карту в рублях или в криптовалюте.",
+  "lang": "RU",
+  "cost": "бесплатно",
+  "team": "1–4",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-хакатон от UK компании по оптимизации кода: участники соревнуются в живой 3D-гонке по Сан-Франциско и мосту Золотые Ворота. Бесплатно, из любой страны, команды 1–4 человека, ИИ-агенты в команде разрешены; доступны 26 языков без JIT и нативного компилято",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://www.xn--80aa3anexr8c.xn--p1acf/tpost/7hfzoru7f1-speed-demon-ii-golden-gate-grand-prix"
+   }
+  ],
+  "organizer": "Hackathon Raptors",
+  "requirements": "См. сайт организатора",
+  "duration": "4 дн.",
+  "auto": true
+ },
+ {
+  "title": "Cheotseon — AI Creator & Maker Debut Stage (Round 1)",
+  "dates": "даты не указаны",
+  "deadline": "31.01.2027",
+  "deadlineSort": "2027-01-31",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Open to everyone; students, employees and solo makers anywhere.",
+  "status": "open",
+  "prize": "KRW 200 000",
+  "prizeSort": 200000.0,
+  "prizeNote": "₩200,000 всего: 1-е место ₩100,000, 2-е ₩60,000, 3-е ₩40,000; также featured interview, бесплатная UX/GEO-диагностика сайта и постоянный листинг в Hall of Firsts.",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Бесплатный международный конкурс AI-проектов от Silsok Plus: можно представить AI-сервис, инструмент или чат-бот. Открыт студентам, сотрудникам и соло-авторам по всему миру.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hack.contestprod.ru/"
+   }
+  ],
+  "organizer": "Silsok Plus (Silsok+)",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "Международный конкурс «Студент года — 2026»",
+  "dates": "12.04.2027",
+  "deadline": "30.03.2027",
+  "deadlineSort": "2027-03-30",
+  "format": "Онлайн",
+  "category": "Авто / студенты",
+  "audience": "Есть номинация «Иностранный студент года»; анкета подписывается заведующим кафедрой, деканом или руководителем подраздел",
+  "status": "open",
+  "prize": "₽600 000",
+  "prizeSort": 600000.0,
+  "prizeNote": "Призовой фонд 600 000 рублей. Гран-при — 10 000 ₽; 1 место — 10 000 ₽ и 20 подарочных сертификатов; 2 место — 5 000 ₽ и 40 подарочных сертификатов; 3 место — 3 000 ₽ и 60 подарочны",
+  "lang": "RU",
+  "cost": "500 руб. за одну номинацию; дополнительная номинация — 150 руб. за каждую",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Международный конкурс для студентов СПО и ВО со 2-го курса, где оцениваются учебные, научные, общественные, цифровые и лидерские достижения в 16 номинациях. Участие дистанционное, заявки и портфолио принимаются до 30 марта 2027 года; призовой фонд составляет 6",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://students.interclover.ru/econ/student.html"
+   }
+  ],
+  "organizer": "НОО «Профессиональная наука»",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "AI4Life Hackathon - Season One",
+  "dates": "13.01.2027–14.01.2027",
+  "deadline": "27.12.2026",
+  "deadlineSort": "2026-12-27",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Уровень указан как open, участие онлайн; явных ограничений по возрасту, статусу, гражданству или региону в тексте нет.",
+  "status": "open",
+  "prize": "Денежные и токен-аллокации, дополнительные compute-кредиты Vecura, сертификаты; ",
+  "prizeSort": 0,
+  "prizeNote": "денежные награды, токен-аллокации, дополнительные compute-кредиты Vecura, сертификаты",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Открытый онлайн-хакатон AI4Life по AI-ориентированному открытию лекарств: участники оптимизируют аналоги ингибиторов KRAS с помощью генеративных моделей. Событие включает этап подачи заявки и планирования, затем 48-часовый спринт; работы судят слепо по качеств",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://hackathonhub.eu/events/ai4life-hackathon-season-one-2027"
+   }
+  ],
+  "organizer": "AI4Life",
+  "requirements": "См. сайт организатора",
+  "duration": "2 дн.",
+  "auto": true
+ },
+ {
+  "title": "Грантовый конкурс «Миллион на твою идею в спорте»",
+  "dates": "07.12.2026–15.02.2027",
+  "deadline": "31.01.2027",
+  "deadlineSort": "2027-01-31",
+  "format": "Онлайн",
+  "category": "Авто / sporttech",
+  "audience": "Принимаются MVP, работающие прототипы, цифровые сервисы, приложения и технологические проекты на стадии разработки или р",
+  "status": "ongoing",
+  "prize": "₽1 000 000",
+  "prizeSort": 1000000.0,
+  "prizeNote": "Единственный победитель получит грант 1 000 000 рублей на реализацию проекта. В финал пройдут 30% конкурсных работ с наиболее высокими оценками; все финалисты имеют равные шансы в ",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "индивидуально или командой",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Грантовый конкурс для предпринимателей, IT-специалистов и разработчиков технологических решений в сфере массового спорта, фитнеса и здорового образа жизни. Принимаются MVP, прототипы, цифровые сервисы и приложения; победитель получит 1 млн рублей на реализацию",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hack.contestprod.ru/"
+   }
+  ],
+  "organizer": "Федерация спортивного программирования России и «Столото»",
+  "requirements": "См. сайт организатора",
+  "duration": "71 дн.",
+  "auto": true
+ },
+ {
+  "title": "Twilio Voice AI Hackathon",
+  "dates": "01.12.2026–25.01.2027",
+  "deadline": "25.01.2027",
+  "deadlineSort": "2027-01-25",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Участие онлайн из любой точки мира; требуется рабочий голосовой агент, отвечающий на реальный звонок.",
+  "status": "ongoing",
+  "prize": "$30 000",
+  "prizeSort": 30000.0,
+  "prizeNote": "Track 1: 1-е место — $7,500, 2-е — $3,000; Track 2: 1-е — $7,500, 2-е — $3,000; 6 поощрительных упоминаний по $1,500 каждому.",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-хакатон Twilio по созданию голосовых AI-агентов в реальном времени, которые отвечают на телефонные звонки и ведут естественный диалог. Участники со всего мира выбирают один из двух треков и борются за $30,000; дедлайн отправки работ — 25 января 2027 год",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://www.nepvents.com/events/cmx62qdp90000oyif551dyvvi"
+   }
+  ],
+  "organizer": "Twilio",
+  "requirements": "См. сайт организатора",
+  "duration": "56 дн.",
+  "auto": true
+ },
+ {
+  "title": "HackTheFashion Global'26",
+  "dates": "08.12.2026–31.12.2026",
+  "deadline": "31.12.2026",
+  "deadlineSort": "2026-12-31",
+  "format": "Онлайн",
+  "category": "Авто / AR/VR",
+  "audience": "Онлайн-мероприятие; ограничений для участников из РФ не указано.",
+  "status": "ongoing",
+  "prize": "$5 000",
+  "prizeSort": 5000.0,
+  "prizeNote": "Призовой фонд $5 000; распределение по местам не указано.",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-хакатон на стыке моды и технологий: участники собирают проект с AI или AR/VR. Мероприятие длится целый месяц, подходит новичкам; регистрация на Devpost до 31 декабря, призовой фонд $5 000.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://simplytk.com/hackathon-tracker"
+   }
+  ],
+  "organizer": "Не указан",
+  "requirements": "См. сайт организатора",
+  "duration": "24 дн.",
+  "auto": true
+ },
+ {
+  "title": "HackTitan",
+  "dates": "02.02.2027–04.02.2027",
+  "deadline": "04.02.2027",
+  "deadlineSort": "2027-02-04",
+  "format": "Онлайн",
+  "category": "Авто / hackathon",
+  "audience": "Новички и профессионалы; соло или команды до 8 человек.",
+  "status": "open",
+  "prize": "₹9 300 000",
+  "prizeSort": 9300000.0,
+  "prizeNote": "Призовой фонд ₹9.3 лакх; распределение по местам не указано; equity не берется.",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "1–8",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "HackTitan — онлайн-хакатон для разработчиков любого уровня с фокусом на базы данных и DevOps. Участники работают удаленно и отправляют решения через Devpost; доступен соло-формат и команды до 8 человек, призовой фонд ₹9.3 лакх.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hack.contestprod.ru/"
+   }
+  ],
+  "organizer": "IWU",
+  "requirements": "См. сайт организатора",
+  "duration": "3 дн.",
+  "auto": true
+ },
+ {
+  "title": "Codegeist 2026",
+  "dates": "27.10.2026–22.12.2026",
+  "deadline": "22.12.2026",
+  "deadlineSort": "2026-12-22",
+  "format": "Онлайн",
+  "category": "Авто / contest",
+  "audience": "Участники строят Forge apps, Rovo agents и MCP integrations.",
+  "status": "ongoing",
+  "prize": "$120 000",
+  "prizeSort": 120000.0,
+  "prizeNote": "$120,000 USD total prize pool",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Соревнование Codegeist 2026 из списка Deadline Desk; указан только срок закрытия 22 декабря 2026 года.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://devhunt.org/hackathons"
+   }
+  ],
+  "organizer": "Atlassian",
+  "requirements": "См. сайт организатора",
+  "duration": "57 дн.",
+  "auto": true
+ },
+ {
+  "title": "Sitecore Hackathon 2027",
+  "dates": "05.03.2027–06.03.2027",
+  "deadline": "19.02.2027",
+  "deadlineSort": "2027-02-19",
+  "format": "Онлайн",
+  "category": "Авто / Sitecore",
+  "audience": "Дополнительные условия и ограничения упомянуты, но не раскрыты в тексте.",
+  "status": "open",
+  "prize": "$450",
+  "prizeSort": 450.0,
+  "prizeNote": "Победившие команды получают по $150 Amazon gift card на каждого участника, то есть $450 на команду из трех человек. Gift cards отправляются на адреса из регистрации. Если в регионе",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "до 3 участников",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Бесплатный онлайн-хакатон сообщества Sitecore: команды до 3 человек за 24 часа создают модуль Sitecore на объявленную тему и представляют код с документацией. Участие открыто для участников не моложе 21 года; победители получают Amazon gift cards.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://sitecorehackathon.org/sitecore-hackathon-2027/"
+   }
+  ],
+  "organizer": "Akshay Sura",
+  "requirements": "См. сайт организатора",
+  "duration": "2 дн.",
+  "auto": true
+ },
+ {
+  "title": "2027 Hackathon Challenge 3: Smart, Digital and Data-Driven Transport",
+  "dates": "14.09.2026–04.03.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-09-14",
+  "format": "Не указан",
+  "category": "Авто / AI",
+  "audience": "Прямых ограничений по гражданству или региону не указано.",
+  "status": "ongoing",
+  "prize": "€7 000",
+  "prizeSort": 7000.0,
+  "prizeNote": "Первое место — €4,000, второе — €2,000, третье — €1,000; призы делятся поровну между членами команды-победителя.",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "3–5",
+  "travel": "Нет данных",
+  "location": "Не указано",
+  "note": "Хакатон WFEO World Engineering Day 2027 посвящён использованию цифровых технологий, данных и ИИ для более безопасного, эффективного и устойчивого транспорта. Команды должны были подготовить технический дизайн, исследование жизнеспособности и прототип; приём за",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://worldengineeringday.net/hackathon/2027-challenge-3/"
+   }
+  ],
+  "organizer": "WFEO (World Engineering Day)",
+  "requirements": "См. сайт организатора",
+  "duration": "172 дн.",
+  "auto": true
+ },
+ {
+  "title": "BizTech 2.0 National Hackathon 2027",
+  "dates": "09.12.2026–22.01.2027",
+  "deadline": "10.01.2027",
+  "deadlineSort": "2027-01-10",
+  "format": "Гибрид",
+  "category": "Авто / hackathon",
+  "audience": "Для студентов NDIM: топ-3 команд I-PITCH проходят напрямую в Grand Finale.",
+  "status": "ongoing",
+  "prize": "₹57 000",
+  "prizeSort": 57000.0,
+  "prizeNote": "Призовой фонд ₹57,000: 1-е место ₹15,000, 2-е место ₹12,000, 3-е место ₹10,000; специальные премии по ₹5,000 за Best Business Model, All-Women's Team, Rising Star и Campus Excellen",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "1–4",
+  "travel": "Нет данных",
+  "location": "New Delhi, India",
+  "note": "Национальный хакатон для студентов, стартап-основателей и инноваторов: команды 1–4 человека разрабатывают решения по шести трекам, связанным с ЦУР ООН, включая AI, FinTech, HealthTech и IoT. Онлайн-питчинг сменяется очным финалом в NDIM в Нью-Дели; победители ",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://starkseek.com/event/biztech-2.0-national-hackathon-2027-ieee-ndim-student-branch"
+   }
+  ],
+  "organizer": "IEEE NDIM Student Branch; New Delhi Institute of Management (NDIM); IEEE Delhi Section; StarkSeek",
+  "requirements": "См. сайт организатора",
+  "duration": "45 дн.",
+  "auto": true
+ },
+ {
+  "title": "CyberSlayer CTF 2027",
+  "dates": "21.01.2027–22.01.2027",
+  "deadline": "21.01.2027",
+  "deadlineSort": "2027-01-21",
+  "format": "Онлайн",
+  "category": "Авто / CTF",
+  "audience": "Возраст, студенческий статус и гражданство не указаны.",
+  "status": "open",
+  "prize": "₹45 000",
+  "prizeSort": 45000.0,
+  "prizeNote": "Призовой фонд ₹45 000: 1-е место — ₹20 000, 2-е место — ₹15 000, 3-е место — ₹10 000. Также предусмотрены призы и сертификаты участия.",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "соло или 1–3",
+  "travel": "Нет данных",
+  "location": "India",
+  "note": "Национальный онлайн-CTF чемпионат для энтузиастов кибербезопасности, этичных хакеров и решателей задач из Индии. Участники соревнуются соло или в командах до 3 человек в двух раундах: 24-часовой онлайн-квалификации и 12-часовом онлайн-финале; проход в финал оп",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://cyberslayer.ctf7.com"
+   },
+   {
+    "l": "Регистрация",
+    "u": "https://unstop.com/competitions/cyberslayer-ctf-2027-kasegaon-education-societys-rajarambapu-institute-of-technology-rit-sangli-1834798"
+   }
+  ],
+  "organizer": "CRYPTX – Cyber Security, Rajarambapu Institute of Technology (RIT)",
+  "requirements": "См. сайт организатора",
+  "duration": "2 дн.",
+  "auto": true
+ },
+ {
+  "title": "Hackathon CodeGryphon",
+  "dates": "25.03.2027–25.03.2027",
+  "deadline": "13.03.2027",
+  "deadlineSort": "2027-03-13",
+  "format": "Онлайн",
+  "category": "Авто / hackathon",
+  "audience": "См. правила на сайте",
+  "status": "open",
+  "prize": "₽111 000",
+  "prizeSort": 111000.0,
+  "prizeNote": "",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-хакатон CodeGryphon: участникам нужно создать свой продукт; призовой фонд составляет 111 000 ₽. Регистрация проходит 11–13 марта, отборочный этап — 25 марта.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://hackathon.codegryphon.self.team/"
+   }
+  ],
+  "organizer": "CodeGryphon",
+  "requirements": "См. сайт организатора",
+  "duration": "1 дн.",
+  "auto": true
+ },
+ {
+  "title": "Хакатон Академии ИИ «В ленте событий»",
+  "dates": "01.12.2026–28.02.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-12-01",
+  "format": "Не указан",
+  "category": "Авто / AI",
+  "audience": "Категория участников и возраст в карточке не указаны; проект Академии ИИ ориентирован на школьников, ограничений для уча",
+  "status": "ongoing",
+  "prize": "₽1 000 000",
+  "prizeSort": 1000000.0,
+  "prizeNote": "Призовой фонд — 1 000 000 ₽.",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Не указано",
+  "note": "Хакатон Академии ИИ «В ленте событий»: участникам нужно создать ИИ-агента для исследования жизни города. Период проведения — декабрь 2026 — февраль 2027, призовой фонд 1 000 000 ₽; категория участников в карточке не указана.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://ai-academy.ru/events/"
+   }
+  ],
+  "organizer": "Академия искусственного интеллекта (AI-ACADEMY)",
+  "requirements": "См. сайт организатора",
+  "duration": "90 дн.",
+  "auto": true
+ },
+ {
+  "title": "Stellar Hacks: Full Orbit",
+  "dates": "14.12.2026–29.12.2026",
+  "deadline": "—",
+  "deadlineSort": "2026-12-14",
+  "format": "Онлайн",
+  "category": "Авто / blockchain",
+  "audience": "Open theme; требуется submit open-source repo.",
+  "status": "ongoing",
+  "prize": "$10 000",
+  "prizeSort": 10000.0,
+  "prizeNote": "$10,000 paid in XLM, top 10 projects",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-хакатон Stellar с открытой темой: участники строят проекты на Stellar testnet или mainnet вAreas payments, DeFi, агентов, игры и инструменты и отправляют open-source репозиторий. Приз $10,000 выплачивается в XLM топ-10 проектам.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://devhunt.org/hackathons"
+   }
+  ],
+  "organizer": "Stellar Development Foundation",
+  "requirements": "См. сайт организатора",
+  "duration": "16 дн.",
+  "auto": true
+ },
+ {
+  "title": "Engineering Microbial Consortia Challenge",
+  "dates": "04.12.2026–04.02.2030",
+  "deadline": "—",
+  "deadlineSort": "2026-12-04",
+  "format": "Не указан",
+  "category": "Авто / AI",
+  "audience": "Уровень: professional.",
+  "status": "ongoing",
+  "prize": "€4 300 000",
+  "prizeSort": 4300000.0,
+  "prizeNote": "Указан приз €4,300,000.00; командам предусмотрена существенная финансовая поддержка.",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Leipzig, DE",
+  "note": "SPRIND Challenge ищет идеи по управлению микробными сообществами с помощью AI для замены ископаемых ресурсов и превращения отходов в полезные материалы. Участие рассчитано на профессиональные команды; событие длится 38 месяцев и состоит из трёх этапов с призом",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://hackathonhub.eu/events/engineering-microbial-consortia-challenge-leipzig-2026"
+   }
+  ],
+  "organizer": "SPRIND (Bundesagentur für Sprunginnovationen)",
+  "requirements": "См. сайт организатора",
+  "duration": "1159 дн.",
+  "auto": true
+ },
+ {
+  "title": "All-Ukrainian Engineering Hackathon SmaRTF: SMART MILITARY ELECTRONICS 5.0",
+  "dates": "30.10.2026–30.01.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-10-30",
+  "format": "Онлайн",
+  "category": "Авто / defense-security",
+  "audience": "Подробные условия участия, возрастные и региональные ограничения не указаны.",
+  "status": "ongoing",
+  "prize": "$2 000",
+  "prizeSort": 2000.0,
+  "prizeNote": "менторство",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-хакатон инженерных решений в области умной военной электроники для поддержки украинской армии. Участники создают функциональные прототипы, которые могут повлиять на ход войны; команды получают поддержку менторов. Уровень участия указан как open.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://hackathonhub.eu/events/all-ukrainian-engineering-hackathon-smartf-smart-military-electronics-5-0-kyiv-2026"
+   }
+  ],
+  "organizer": "КПІ ім. Ігоря Сікорського",
+  "requirements": "См. сайт организатора",
+  "duration": "93 дн.",
+  "auto": true
+ },
+ {
+  "title": "VentuRISE 2027: Karnataka Startup Challenge with a US$300,000 Prize Pool",
+  "dates": "даты не указаны",
+  "deadline": "31.12.2026",
+  "deadlineSort": "2026-12-31",
+  "format": "Не указан",
+  "category": "Авто / deeptech",
+  "audience": "Бесплатный вход.",
+  "status": "open",
+  "prize": "$300 000",
+  "prizeSort": 300000.0,
+  "prizeNote": "Призовой фонд US$300,000; распределение по местам не указано.",
+  "lang": "—",
+  "cost": "бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Не указано",
+  "note": "Бесплатный глобальный челлендж правительства Карнатаки и TiE Bangalore для стартапов в электронике, аэрокосмической/оборонной сфере и чистой мобильности. Призовой фонд US$300,000, заявки до 31 декабря 2026 года.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hack.contestprod.ru/"
+   }
+  ],
+  "organizer": "Karnataka government, TiE Bangalore",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "GITAM Innovation Challenge 2026: ₹4.9L+ Prizes for Student Founders",
+  "dates": "даты не указаны",
+  "deadline": "31.12.2026",
+  "deadlineSort": "2026-12-31",
+  "format": "Не указан",
+  "category": "Авто / pitch",
+  "audience": "Есть школьный и студенческий треки.",
+  "status": "open",
+  "prize": "₹490 000",
+  "prizeSort": 490000.0,
+  "prizeNote": "Призы от ₹4.9 лакх; распределение по местам не указано.",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Hyderabad, India",
+  "note": "Национальный питч-конкурс для школьников 10–12 классов, студентов и недавних выпускников с менторским буткемпом и финалом в GITAM Hyderabad. Призы от ₹4.9 лакх, регистрация до 31 декабря 2026 года.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hack.contestprod.ru/"
+   }
+  ],
+  "organizer": "GITAM",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "AICD Global Hackathon 2027: App + Agent",
+  "dates": "01.12.2026–24.04.2027",
+  "deadline": "05.01.2027",
+  "deadlineSort": "2027-01-05",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Открыто студентам и профессионалам; страны без отдельного раунда участвуют в открытом континентальном раунде. Подача на ",
+  "status": "ongoing",
+  "prize": "Глобальный победитель получает титул AICD Global Hackathon 2027 winner и трофей;",
+  "prizeSort": 0,
+  "prizeNote": "титул победителя и трофей, верифицируемые сертификаты, публикация на сайте и в каналах AICD, демо-слот в AICD Virtual night или App Makers session",
+  "lang": "EN/FR",
+  "cost": "бесплатно",
+  "team": "2–5",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Международный онлайн-хакатон: команды из 2–5 человек создают приложение и AI-агента, который выполняет реальную работу в приложении или рядом с ним под контролем человека. Участие бесплатное, открыто студентам и профессионалам; соревнование проходит в три этап",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://aicommunitydays.ai/hackathon"
+   }
+  ],
+  "organizer": "AI Community Days (AICD)",
+  "requirements": "См. сайт организатора",
+  "duration": "145 дн.",
+  "auto": true
+ },
+ {
+  "title": "Олимпиада Траектория Будущего",
+  "dates": "01.11.2026",
+  "deadline": "20.01.2027",
+  "deadlineSort": "2027-01-20",
+  "format": "Гибрид",
+  "category": "Авто / IT",
+  "audience": "Для учащихся школ, колледжей и вузов 11–23 лет. Номинации имеют собственные возрастные группы: 11–14, 15–18, 14–23, 13–1",
+  "status": "open",
+  "prize": "Сертификат участника олимпиады даёт дополнительные баллы к ЕГЭ; сертификат компа",
+  "prizeSort": 0,
+  "prizeNote": "сертификат участника, сертификат компании-партнёра, дополнительные баллы к ЕГЭ, призы от партнёров",
+  "lang": "RU",
+  "cost": "бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Россия",
+  "note": "Всероссийская многопрофильная олимпиада в сфере ИТ и креативных технологий: участники решают реальные кейсы в номинациях от программирования и VR до ИИ и безопасной разработки. Открыта для учащихся школ, колледжей и вузов 11–23 лет, проходит онлайн из любой то",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://tbolimpiada.ru/"
+   }
+  ],
+  "organizer": "Профессиональное объединение экспертов отрасли, курирует вопросы сертификации; Высшая ступень образовательной экосистемы IThub, готовит специалистов для креативных и ИТ-индустрий",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "Imperial AI Ventures Hackathon",
+  "dates": "05.02.2027–07.02.2027",
+  "deadline": "31.12.2026",
+  "deadlineSort": "2026-12-31",
+  "format": "Офлайн",
+  "category": "Авто / AI",
+  "audience": "Участие открыто студентам Кембриджского университета; ограничения по гражданству или региону не указаны.",
+  "status": "open",
+  "prize": "£5 000",
+  "prizeSort": 5000.0,
+  "prizeNote": "£5,000 in prize money",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "London, United Kingdom",
+  "note": "Хакатон для студентов Кембриджского университета, где за выходные нужно придумать идею, собрать команду и превратить её в концепцию AI-венчурного проекта. Пройдёт 5–7 февраля 2027 года в Imperial College London, призовой фонд — £5,000.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://www.c2d3.cam.ac.uk/events/imperial-ai-ventures-hackathon-0"
+   }
+  ],
+  "organizer": "Imperial AI Ventures",
+  "requirements": "См. сайт организатора",
+  "duration": "3 дн.",
+  "auto": true
+ },
+ {
+  "title": "Germany · AICD Global Hackathon 2027: App + Agent",
+  "dates": "08.02.2027–21.02.2027",
+  "deadline": "05.01.2027",
+  "deadlineSort": "2027-01-05",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Возрастные, студенческие и школьные ограничения не указаны.",
+  "status": "open",
+  "prize": "Денежные призы не указаны. Победитель Germany round проходит в Europe final; кон",
+  "prizeSort": 0,
+  "prizeNote": "проход в Europe final, проход в глобальный финал для континентальных победителей, проход победителя в Europe final, участие в глобальном финале для победителей континентальных фина",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Germany",
+  "note": "Germany round AICD Global Hackathon 2027: команды создают приложение и его AI-агента, затем онлайн представляют 20-минутный live demo жюри Германии. Победитель проходит в Europe final, а континентальные победители — в глобальный финал.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://aicommunitydays.ai/hackathon/germany"
+   }
+  ],
+  "organizer": "AI Community Days (AICD)",
+  "requirements": "См. сайт организатора",
+  "duration": "14 дн.",
+  "auto": true
+ },
+ {
+  "title": "Agri-Tech Hackathon 2027: 24 Hours to Hack the Harvest",
+  "dates": "28.01.2027–29.01.2027",
+  "deadline": "27.12.2026",
+  "deadlineSort": "2026-12-27",
+  "format": "Гибрид",
+  "category": "Авто / agritech",
+  "audience": "Прямых ограничений по гражданству не указано; событие описано как national-level и open for all, но международная доступ",
+  "status": "open",
+  "prize": "₹350 000",
+  "prizeSort": 350000.0,
+  "prizeNote": "Призовой фонд Rs 3,50,000: победитель — Rs 1,50,000 и сертификат, первый призёр — Rs 1,20,000, второй призёр — Rs 80,000.",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "3–4",
+  "travel": "Нет данных",
+  "location": "Mumbai, India",
+  "note": "24-часовой хакатон в Мумбаи, где студенческие команды создают технологические решения для сельского хозяйства — от фермы до цепочки поставок. Первый раунд проходит онлайн через подачу абстракта и видео, финал — офлайн в KJSSE. Призовой фонд составляет Rs 3,50,",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://eventnews.in/events/agri-tech-hackathon-2027"
+   }
+  ],
+  "organizer": "e-CESA, K.J. Somaiya School of Engineering (KJSSE)",
+  "requirements": "См. сайт организатора",
+  "duration": "2 дн.",
+  "auto": true
+ },
+ {
+  "title": "HackIllinois 2027: Forge Your Frontier",
+  "dates": "26.02.2027–28.02.2027",
+  "deadline": "29.01.2027",
+  "deadlineSort": "2027-01-29",
+  "format": "Офлайн",
+  "category": "Авто / hackathon",
+  "audience": "Предыдущий опыт программирования не требуется, приветствуются все уровни подготовки.",
+  "status": "open",
+  "prize": "Призы будут объявлены ближе к событию.",
+  "prizeSort": 0,
+  "prizeNote": "менторство, воркшопы, тех-токи, ночное пространство для работы над проектом",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Urbana-Champaign",
+  "note": "HackIllinois 2027 — очный хакатон для текущих студентов и недавних выпускников, который пройдёт в University of Illinois Urbana-Champaign 26–28 февраля 2027 года. Участники будут создавать проекты при поддержке менторов, воркшопов и тех-токов; призы будут объя",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://hackillinois.org/"
+   }
+  ],
+  "organizer": "HackIllinois",
+  "requirements": "См. сайт организатора",
+  "duration": "3 дн.",
+  "auto": true
+ },
+ {
+  "title": "2026 Imagine Cup Competition",
+  "dates": "01.01.2026–31.12.2026",
+  "deadline": "—",
+  "deadlineSort": "2026-01-01",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Соревнование описано как глобальное и открытое для студентов; ограничений по региону в тексте нет.",
+  "status": "ongoing",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "доступ к AI-технологиям Microsoft, персональные рекомендации, менторская поддержка, нетворкинг с экспертами",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Глобальное студенческое соревнование для начинающих основателей, где инновационные идеи превращаются в реальные решения. Участники получают доступ к AI-технологиям Microsoft, персональные рекомендации, поддержку экспертов и ресурсы для развития стартапа.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hackathonhub.eu/events/2026-imagine-cup-competition-2026"
+   }
+  ],
+  "organizer": "Microsoft",
+  "requirements": "См. сайт организатора",
+  "duration": "365 дн.",
+  "auto": true
+ },
+ {
+  "title": "START Hack 2027 | Start the Avalanche",
+  "dates": "17.03.2027–19.03.2027",
+  "deadline": "28.02.2027",
+  "deadlineSort": "2027-02-28",
+  "format": "Офлайн",
+  "category": "Авто / hackathon",
+  "audience": "Возрастные, студенческие и географические ограничения в тексте не указаны; указано 80+ национальностей.",
+  "status": "open",
+  "prize": "CHF 10 000",
+  "prizeSort": 10000.0,
+  "prizeNote": "CHF 10 000 денежный приз; также упомянуты кейс-призы от партнеров без уточнения распределения и условий.",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "St. Gallen, Switzerland",
+  "note": "START Hack 2027 — 36-часовой предпринимательский хакатон в St. Gallen, где участники решают реальные кейсы компаний и соревнуются за CHF 10 000. Мероприятие пройдет 17–19 марта 2027 года в Olma Messen St. Gallen; бейдж хакера также открывает доступ к START Sum",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://www.startglobal.org/start-hack"
+   }
+  ],
+  "organizer": "START Global",
+  "requirements": "См. сайт организатора",
+  "duration": "3 дн.",
+  "auto": true
+ },
+ {
+  "title": "YAI Singapore: Youth AI Hackathon 2026–27 (ages 7–24)",
+  "dates": "31.01.2027–31.01.2027",
+  "deadline": "02.01.2027",
+  "deadlineSort": "2027-01-02",
+  "format": "Гибрид",
+  "category": "Авто / AI",
+  "audience": "В заголовке указан общий диапазон 7–24 лет, но эта страница описывает университетский дивизион 18–24 лет.",
+  "status": "open",
+  "prize": "SGD 35 550",
+  "prizeSort": 35550.0,
+  "prizeNote": "Всего S$35,550 в призах: трофеи и денежные призы в каждом дивизионе, восемь специальных наград; в университетском дивизионе SGD 18,500 денежных призов; каждый участник с корректной",
+  "lang": "EN",
+  "cost": "SGD 68 per student (limited fee waivers available)",
+  "team": "соло или 1–4",
+  "travel": "Нет данных",
+  "location": "Singapore, Singapore",
+  "note": "Международный AI-хакатон; на этой странице описан университетский дивизион для студентов 18–24 лет из любой страны. Участники выбирают один из треков: AI Art, AI Robotics & Smart Devices, AI for Good или AI Agents; разработка идёт удалённо, а финальный Demo We",
+  "links": [
+   {
+    "l": "Регистрация",
+    "u": "https://yai.sg/register"
+   }
+  ],
+  "organizer": "Youth and Children Education Society (Singapore), YCESS",
+  "requirements": "См. сайт организатора",
+  "duration": "1 дн.",
+  "auto": true
+ },
+ {
+  "title": "Bytex Open-Source Trading Engine Hackathon",
+  "dates": "15.12.2026–06.01.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-12-15",
+  "format": "Онлайн",
+  "category": "Авто / crypto",
+  "audience": "Вклад через GitHub issues и pull requests.",
+  "status": "ongoing",
+  "prize": "USDT 1 500",
+  "prizeSort": 1500.0,
+  "prizeNote": "$1,500 in USDT, bounty-style",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Баунти-стиль онлайн-хакатон по open-source .NET-криптотрейдинговому движку: участники отправляют run reports, стратегии, индикаторы и exchange sandboxes через GitHub issues и pull requests. Приз $1,500 в USDT.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://devhunt.org/hackathons"
+   }
+  ],
+  "organizer": "Bytex",
+  "requirements": "См. сайт организатора",
+  "duration": "23 дн.",
+  "auto": true
+ },
+ {
+  "title": "Winter 2026 | 4th ICANEWS International Research Contest",
+  "dates": "даты не указаны",
+  "deadline": "27.12.2026",
+  "deadlineSort": "2026-12-27",
+  "format": "Онлайн",
+  "category": "Авто / research",
+  "audience": "High school, undergraduate and graduate students worldwide; all research fields.",
+  "status": "open",
+  "prize": "Сертификаты для всех награждённых; публикация в ICANEWS, видеоинтервью и.feature",
+  "prizeSort": 0,
+  "prizeNote": "publication in ICANEWS, interview video, feature article, publication",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Международный онлайн-конкурс исследовательских работ для школьников, бакалавров, магистрантов и аспирантов worldwide. Принимаются работы из разных областей, включая технические и инженерные.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hack.contestprod.ru/"
+   }
+  ],
+  "organizer": "ICANEWS Global Research",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "Конкурс «Большие вызовы»",
+  "dates": "21.12.2026–25.05.2027",
+  "deadline": "17.02.2027",
+  "deadlineSort": "2027-02-17",
+  "format": "Не указан",
+  "category": "Авто / AI",
+  "audience": "Если над проектом работали несколько участников, каждому нужно подать заявку индивидуально; проекты должны иметь разные ",
+  "status": "open",
+  "prize": "Участники могут получить до 10 дополнительных баллов при поступлении в вуз. Побе",
+  "prizeSort": 0,
+  "prizeNote": "до 10 дополнительных баллов при поступлении в вуз, гранты Президента РФ, стажировки, научные мероприятия «Сириуса»",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "соло",
+  "travel": "Нет данных",
+  "location": "Не указано",
+  "note": "Международный конкурс научно-технологических проектов для школьников 7–11 классов и студентов 1–2 курсов колледжей и техникумов до 19 лет. Участники подают индивидуальный проект по одному из 10 направлений, включая большие данные, ИИ и информационную безопасно",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://bigchallenges.ru/"
+   }
+  ],
+  "organizer": "Фонд «Талант и успех»",
+  "requirements": "См. сайт организатора",
+  "duration": "156 дн.",
+  "auto": true
+ },
+ {
+  "title": "Rawstrix CTF 2027",
+  "dates": "26.01.2027–27.01.2027",
+  "deadline": "24.01.2027",
+  "deadlineSort": "2027-01-24",
+  "format": "Онлайн",
+  "category": "Авто / CTF",
+  "audience": "См. правила на сайте",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "CRTP voucher, Premium, 30% off Yearly Premium",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "соло или 1–4",
+  "travel": "Нет данных",
+  "location": "India",
+  "note": "Это онлайн-CTF в формате Jeopardy, организованный Rawstrix CTF. Соревнование пройдёт 26–27 января 2027 года.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://rawstrix.com/ctf/"
+   }
+  ],
+  "organizer": "Rawstrix CTF",
+  "requirements": "См. сайт организатора",
+  "duration": "2 дн.",
+  "auto": true
+ },
+ {
+  "title": "Deloitte Spark Hackathon 2027",
+  "dates": "06.02.2027–07.02.2027",
+  "deadline": "10.01.2027",
+  "deadlineSort": "2027-01-10",
+  "format": "Офлайн",
+  "category": "Авто / AI",
+  "audience": "Студенты и early-career professionals. Выбранный профиль является предпочтением, финальное распределение зависит от сост",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "менторство Deloitte, нетворкинг с профессионалами и участниками, внутренний взгляд на работу цифровых консультантов Deloitte, развитие навыков решения проблем, технологий, коммуник",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "4",
+  "travel": "Нет данных",
+  "location": "Stockholm",
+  "note": "Двухдневный хакатон Deloitte Spark в Стокгольме 6–7 февраля 2027 года для студентов и ранних карьерных специалистов. Команды из четырёх человек решают реальный бизнес-кейс с поддержкой менторов Deloitte и представляют решение жюри; доступны профили Data Analyt",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://jobs.smartrecruiters.com/DeloitteNordic/744000166972394-deloitte-event-spark-hackathon-2027-"
+   }
+  ],
+  "organizer": "Deloitte",
+  "requirements": "См. сайт организатора",
+  "duration": "2 дн.",
+  "auto": true
+ },
+ {
+  "title": "Всероссийский форум научной молодёжи «Шаг в будущее’2027»",
+  "dates": "22.03.2027–26.03.2027",
+  "deadline": "13.01.2027",
+  "deadlineSort": "2027-01-13",
+  "format": "Офлайн",
+  "category": "Авто / science",
+  "audience": "Проекты учащихся 2–7 классов будут представлены на форуме только для победителей Национального соревнования «Шаг в будущ",
+  "status": "open",
+  "prize": "Упомянут Научно-технологический кубок России в главной баталии форума — битве ко",
+  "prizeSort": 0,
+  "prizeNote": "работа в 53 научных и инженерных секциях, посещение научных лабораторий и инженерных центров, участие в Российской научно-технологической выставке-ярмарке молодых исследователей и ",
+  "lang": "RU",
+  "cost": "бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Россия",
+  "note": "Всероссийский форум научной молодёжи «Шаг в будущее’2027» — конкурсное событие для талантливых школьников 8–11 классов, кадет, суворовцев, нахимовцев и студентов колледжей, техникумов и младших курсов вузов с выполненными исследованиями и разработками. С 22 по",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://www.step-into-the-future.ru/news/news18112026.php"
+   },
+   {
+    "l": "Регистрация",
+    "u": "https://шагвбудущее.рф/registration"
+   }
+  ],
+  "organizer": "Российская научно-социальная программа «Шаг в будущее»",
+  "requirements": "См. сайт организатора",
+  "duration": "5 дн.",
+  "auto": true
+ },
+ {
+  "title": "SKILLOUT Hackathon · Сезон 3",
+  "dates": "07.02.2027–08.02.2027",
+  "deadline": "01.02.2027",
+  "deadlineSort": "2027-02-01",
+  "format": "Гибрид",
+  "category": "Авто / AI",
+  "audience": "Для профессиональных продакшнов и сильных команд.",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "токены на нейросети GPTunneL, ротация работ в рекламе брендов",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "3",
+  "travel": "Нет данных",
+  "location": "Москва",
+  "note": "24-часовой хакатон по генеративному AI-видео для профессиональных продакшнов и сильных команд, запланированный на февраль 2027 года. Участники работают с реальными брифами брендов; доступны офлайн- и онлайн-лига, команды по 3 человека.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://hub.skillout.pro/"
+   }
+  ],
+  "organizer": "SKILLOUT",
+  "requirements": "См. сайт организатора",
+  "duration": "2 дн.",
+  "auto": true
+ },
+ {
+  "title": "Мегаконкурс ИТМО 2027",
+  "dates": "12.01.2027–05.02.2027",
+  "deadline": "11.01.2027",
+  "deadlineSort": "2027-01-11",
+  "format": "Онлайн",
+  "category": "Авто / олимпиада",
+  "audience": "После победы нужно подать документы с 2027-06-20 через Госуслуги, лично или почтой и указать соответствующее вступительн",
+  "status": "open",
+  "prize": "Победа в Мегаконкурсе учитывается как достижение, дающее до 75 баллов в четвёрто",
+  "prizeSort": 0,
+  "prizeNote": "право не сдавать вступительные экзамены, до 75 баллов в портфолио, право не сдавать вступительные экзамены в магистратуру, лекции и воркшопы от преподавателей ИТМО и корпоративных ",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Мегаконкурс ИТМО — онлайн-соревнование для студентов и выпускников вузов России и зарубежья с образовательным и олимпиадным этапами, более чем 20 треками в IT, физике, экологии и бизнесе. Отбор проходит 2027-01-12 — 2027-01-15, финал с решением кейсов — 2027-0",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://news.itmo.ru/ru/news/14648/"
+   }
+  ],
+  "organizer": "Университет ИТМО",
+  "requirements": "См. сайт организатора",
+  "duration": "25 дн.",
+  "auto": true
+ },
+ {
+  "title": "Build @ Deerfield",
+  "dates": "12.12.2026–21.01.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-12-12",
+  "format": "Гибрид",
+  "category": "Авто / health",
+  "audience": "Пятинедельная виртуальная сборка для отобранных небольших команд.",
+  "status": "ongoing",
+  "prize": "$250 000",
+  "prizeSort": 250000.0,
+  "prizeNote": "$250K+ in grants and prizes: $10K per selected team plus $120K for winners",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "New York, United States",
+  "note": "Пятинедельный виртуальный хакатон в сфере healthcare и life sciences AI для отобранных небольших команд, завершающийся демо-днем в Нью-Йорке. Призы и гранты превышают $250K: $10K каждой отобранной команде и $120K победителям.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://devhunt.org/hackathons"
+   }
+  ],
+  "organizer": "Out-of-Pocket and Deerfield Management",
+  "requirements": "См. сайт организатора",
+  "duration": "41 дн.",
+  "auto": true
+ },
+ {
+  "title": "Международная студенческая олимпиада «Изумруд.Студент»",
+  "dates": "01.09.2026–27.03.2027",
+  "deadline": "19.01.2027",
+  "deadlineSort": "2027-01-19",
+  "format": "Гибрид",
+  "category": "Авто / олимпиада",
+  "audience": "Профили участия: естественные науки, инженерные науки, математика и информатика, социальные и гуманитарные науки, эконом",
+  "status": "ongoing",
+  "prize": "Победителям назначается повышенная стипендия (в 2025/26 году — 10 000 ₽ в месяц)",
+  "prizeSort": 0,
+  "prizeNote": "повышенная стипендия победителям, бюджет в магистратуру УрФУ без вступительного экзамена, +5 баллов за отборочный этап, +10 баллов за заключительный этап",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Россия и страны ближнего зарубежья",
+  "note": "Международная студенческая олимпиада УрФУ «Изумруд.Студент» для студентов бакалавриата и специалитета по пяти профилям, включая математику и информатику. Отбор проходит онлайн с 1 сентября 2026 по 19 января 2027, заключительный этап — офлайн 30 января–2 феврал",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://dovuz.urfu.ru/olymps/izumrud-student/index"
+   }
+  ],
+  "organizer": "Уральский федеральный университет",
+  "requirements": "См. сайт организатора",
+  "duration": "208 дн.",
+  "auto": true
+ },
+ {
+  "title": "RoboScience Hackathon 2027",
+  "dates": "19.02.2027–21.02.2027",
+  "deadline": "18.02.2027",
+  "deadlineSort": "2027-02-18",
+  "format": "Гибрид",
+  "category": "Авто / robotics",
+  "audience": "Возраст ориентировочно 14–30 лет. Командное участие; для проектных треков — до 5 участников. Требуется базовый Python, П",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "до 5 участников (проектные треки)",
+  "travel": "Нет данных",
+  "location": "Москва",
+  "note": "Международные робототехнические соревнования и хакатон-треки с подготовительным онлайн-интенсивом на симуляторе Darwin. Участвуют школьники 7–11 классов и студенты 1–4 курсов; основной этап пройдёт в Москве 19–21 февраля 2027 года. Форматы включают командные п",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://wiki.appliedrobotics.ru/challenges/RoboScienceHackathon/2027/"
+   }
+  ],
+  "organizer": "МФТИ, Центральный университет, ЦИИР; федерация — КОФЕРОС",
+  "requirements": "См. сайт организатора",
+  "duration": "3 дн.",
+  "auto": true
+ },
+ {
+  "title": "FRONTIER//26",
+  "dates": "даты не указаны",
+  "deadline": "24.12.2026",
+  "deadlineSort": "2026-12-24",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Онлайн-хакатоны в трекере доступны всем желающим.",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-хакатон с темами Machine Learning/AI, Beginner Friendly и Low/No Code; дедлайн 24 декабря 2026 года, список на Devpost.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://simplytk.com/hackathon-tracker"
+   }
+  ],
+  "organizer": "Не указан",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "SLAY HACKS",
+  "dates": "даты не указаны",
+  "deadline": "25.12.2026",
+  "deadlineSort": "2026-12-25",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Онлайн-хакатоны в трекере доступны всем желающим.",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-хакатон с темами Beginner Friendly, Open Ended и Machine Learning/AI; дедлайн 25 декабря 2026 года, список на Devpost.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://simplytk.com/hackathon-tracker"
+   }
+  ],
+  "organizer": "Не указан",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "Конкурс социально-значимых проектов «1-й стартап с ТОГУ»",
+  "dates": "01.10.2026–30.03.2027",
+  "deadline": "28.02.2027",
+  "deadlineSort": "2027-02-28",
+  "format": "Гибрид",
+  "category": "Авто / стартап",
+  "audience": "Конкурс включён в Перечень олимпиад и иных интеллектуальных и творческих конкурсов Министерства просвещения РФ на 2026/2",
+  "status": "ongoing",
+  "prize": "Победитель I степени — 50 000 рублей; призёр II степени — 30 000 рублей; призёр ",
+  "prizeSort": 0,
+  "prizeNote": "дополнительные баллы при поступлении в ТОГУ: участники — 4, призёры — 6, победители — 8, возможность получения дополнительных баллов при поступлении в другие вузы РФ по правилам пр",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Хабаровск, Россия",
+  "note": "Конкурс социально значимых проектов ТОГУ для обучающихся школ, СПО, вузов и дополнительного образования РФ, а также иностранных государств. Участники подают проект в одном из модулей, включая информационные и цифровые технологии; заключительный этап включает п",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://togudv.ru/ru/applicant/olimpics-konkurs/konkurs/startup/"
+   }
+  ],
+  "organizer": "Тихоокеанский государственный университет имени М.П. Даниловского (ТОГУ)",
+  "requirements": "См. сайт организатора",
+  "duration": "181 дн.",
+  "auto": true
+ },
+ {
+  "title": "Снежный Гик-батл",
+  "dates": "01.12.2026–30.12.2026",
+  "deadline": "30.12.2026",
+  "deadlineSort": "2026-12-30",
+  "format": "Онлайн",
+  "category": "Авто / math",
+  "audience": "См. правила на сайте",
+  "status": "ongoing",
+  "prize": "Призы от Сбера за успехи в математической игре; распределение и состав призов не",
+  "prizeSort": 0,
+  "prizeNote": "узнать больше о карьере в ИТ зелёного банка",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Россия",
+  "note": "Онлайн-соревнование от Phystech.Genesis и Сбера, где участники рассчитывают траекторию снежков с помощью формул, проходят препятствия и зарабатывают снежинки. Доступна игра в общем мире или закрытом лобби с друзьями, за математические достижения предусмотрены ",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://codenrock.com/contests/snezhnyy-gik-batl"
+   }
+  ],
+  "organizer": "Phystech.Genesis и Сбер",
+  "requirements": "См. сайт организатора",
+  "duration": "30 дн.",
+  "auto": true
+ },
+ {
+  "title": "MIT India Hackathon 2027 · Indore Round",
+  "dates": "30.01.2027–30.01.2027",
+  "deadline": "07.01.2027",
+  "deadlineSort": "2027-01-07",
+  "format": "Офлайн",
+  "category": "Авто / hackathon",
+  "audience": "См. правила на сайте",
+  "status": "open",
+  "prize": "₹329 000",
+  "prizeSort": 329000.0,
+  "prizeNote": "₹3,29,000 for Indore Round; page mentions ₹51L series",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Indore, India",
+  "note": "Очный Indore Round хакатона MIT India Hackathon 2027 от MIT India × MastryHub, темы ESM и FAD, 30 января 2027 года; регистрация до 7 января. Для раунда указан приз ₹3,29,000 в рамках серии ₹51L.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://reskilll.com/"
+   }
+  ],
+  "organizer": "MIT India × MastryHub",
+  "requirements": "См. сайт организатора",
+  "duration": "1 дн.",
+  "auto": true
+ },
+ {
+  "title": "GenHacks",
+  "dates": "даты не указаны",
+  "deadline": "26.12.2026",
+  "deadlineSort": "2026-12-26",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Онлайн-хакатоны в трекере доступны всем желающим.",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-хакатон с темами Beginner Friendly, IoT и Machine Learning/AI; дедлайн 26 декабря 2026 года, список на Devpost.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://simplytk.com/hackathon-tracker"
+   }
+  ],
+  "organizer": "Не указан",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "ConstructEd 2026",
+  "dates": "даты не указаны",
+  "deadline": "29.12.2026",
+  "deadlineSort": "2026-12-29",
+  "format": "Онлайн",
+  "category": "Авто / education",
+  "audience": "Онлайн-хакатоны в трекере доступны всем желающим.",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-хакатон на темы Education, Machine Learning/AI и Open Ended; дедлайн 29 декабря 2026 года, список на Devpost.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://simplytk.com/hackathon-tracker"
+   }
+  ],
+  "organizer": "Не указан",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "Хахатон в 3D 2026: Создай свою вселенную!",
+  "dates": "16.11.2026–28.01.2027",
+  "deadline": "23.12.2026",
+  "deadlineSort": "2026-12-23",
+  "format": "Не указан",
+  "category": "Авто / 3D",
+  "audience": "См. правила на сайте",
+  "status": "ongoing",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "бесплатное обучение",
+  "lang": "RU",
+  "cost": "бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Санкт-Петербург, Россия",
+  "note": "Хакатон в 3D 2026: участникам предлагается создать свою вселенную. В доступном фрагменте указаны только название, язык страницы и ссылка на страницу события; даты и условия участия не приведены.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://codenrock.com/contests/hahaton-3d-2026"
+   }
+  ],
+  "organizer": "Не указан",
+  "requirements": "См. сайт организатора",
+  "duration": "74 дн.",
+  "auto": true
+ },
+ {
+  "title": "Снежный Гик-батл: твой интеллект в деле! Заряжай формулы, играй в снежки с друзьями и выигрывай призы!",
+  "dates": "01.12.2026–30.12.2026",
+  "deadline": "—",
+  "deadlineSort": "2026-12-01",
+  "format": "Онлайн",
+  "category": "Авто / math",
+  "audience": "Возрастные, студенческие и региональные ограничения не указаны.",
+  "status": "ongoing",
+  "prize": "Призы от Сбера; конкретные награды, распределение и условия не указаны.",
+  "prizeSort": 0,
+  "prizeNote": "узнать больше о карьере в ИТ зелёного банка",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-соревнование Phystech.Genesis и Сбера, где участники задают формулой траекторию снежка, обходят препятствия и сражаются с мобами. Мероприятие проходит с 1 по 30 декабря; участники могут выиграть призы от Сбера и узнать больше о карьере в ИТ зелёного бан",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://snowgeekbattle.ru/?utm_medium=hacklist&utm_source=groups&utm_campaign=anons1"
+   }
+  ],
+  "organizer": "Phystech.Genesis и Сбер",
+  "requirements": "См. сайт организатора",
+  "duration": "30 дн.",
+  "auto": true
+ },
+ {
+  "title": "YouthX Global Campus Innovation Challenge 2027",
+  "dates": "даты не указаны",
+  "deadline": "31.12.2026",
+  "deadlineSort": "2026-12-31",
+  "format": "Не указан",
+  "category": "Авто / innovation",
+  "audience": "University students aged 18–25 (Bachelor, Master, PhD); all academic disciplines.",
+  "status": "open",
+  "prize": "Топ-10 финальных команд представят решение на YouthX Global Finale в апреле 2027",
+  "prizeSort": 0,
+  "prizeNote": "showcase at YouthX Global Finale, expert mentorship, global exposure",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Не указано",
+  "note": "Бесплатный глобальный конкурс инноваций для университетских студентов 18–25 лет: команды разрабатывают решения реальных задач. Топ-10 финалистов смогут представить решение на YouthX Global Finale в апреле 2027 года, получить менторство и международную видимост",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hack.contestprod.ru/"
+   }
+  ],
+  "organizer": "Unicorn Next",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "DevQuest 2027",
+  "dates": "22.01.2027–23.01.2027",
+  "deadline": "10.01.2027",
+  "deadlineSort": "2027-01-10",
+  "format": "Офлайн",
+  "category": "Авто / hackathon",
+  "audience": "См. правила на сайте",
+  "status": "open",
+  "prize": "₹200 000",
+  "prizeSort": 200000.0,
+  "prizeNote": "₹2,00,000 prize",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Bengaluru, India",
+  "note": "Очный 30-часовой хакатон CMR University × MastryHub в Bengaluru 22–23 января 2027 года; идеи нужно отправить до 10 января. Приз ₹2,00,000.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://reskilll.com/"
+   }
+  ],
+  "organizer": "CMR University × MastryHub",
+  "requirements": "См. сайт организатора",
+  "duration": "2 дн.",
+  "auto": true
+ },
+ {
+  "title": "Zoho Community Global Virtual Hackathon",
+  "dates": "04.01.2027–31.01.2027",
+  "deadline": "03.01.2027",
+  "deadlineSort": "2027-01-03",
+  "format": "Онлайн",
+  "category": "Авто / hackathon",
+  "audience": "Ограничения не указаны; глобальный виртуальный формат.",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Zoho Community анонсирует глобальный онлайн-хакатон. Регистрация проходит с 10 декабря 2026 года по 3 января 2027 года, разработка и подача решений — с 4 по 31 января 2027 года.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://www.instagram.com/p/Dg11f19PVyn/"
+   }
+  ],
+  "organizer": "Zoho Community",
+  "requirements": "См. сайт организатора",
+  "duration": "28 дн.",
+  "auto": true
+ },
+ {
+  "title": "Технокубок",
+  "dates": "06.12.2026–14.03.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-12-06",
+  "format": "Гибрид",
+  "category": "Авто / алгоритмы",
+  "audience": "Ученики 8–11 классов; в сезоне 2026/27 также допускаются студенты СПО на условиях организатора.",
+  "status": "ongoing",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "специальные права при поступлении в отдельных вузах",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Россия",
+  "note": "Алгоритмическая олимпиада для учеников 8–11 классов; в сезоне 2026/27 также допускаются студенты СПО на условиях организатора. Ближайший онлайн-раунд уже прошёл 6 декабря, дальше пройдут очный региональный этап 30 января и финал 12–14 марта 2027 года.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hack.contestprod.ru/"
+   }
+  ],
+  "organizer": "Не указан",
+  "requirements": "См. сайт организатора",
+  "duration": "99 дн.",
+  "auto": true
+ },
+ {
+  "title": "Data for Good Work Hackathon (ClickHouse)",
+  "dates": "04.01.2027–05.02.2027",
+  "deadline": "05.02.2027",
+  "deadlineSort": "2027-02-05",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "Проект ориентирован на людей вне техсферы: teachers, nurses, farmers, city staff.",
+  "status": "open",
+  "prize": "Per region: trip to an AWS Summit or $5,000 cash; 2nd $2,500, 3rd $1,500, bonus ",
+  "prizeSort": 0,
+  "prizeNote": "trip to an AWS Summit, поездка на AWS Summit",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "соло или 1–4",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Пятинедельный онлайн-хакатон по созданию AI-проекта для людей вне техсферы — учителей, медсестер, фермеров и городских сотрудников — с использованием ClickHouse, AWS и Langfuse. Участие 18+, соло или командами до четырех человек; заявки до 5 февраля 2027 года.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://devhunt.org/hackathons"
+   }
+  ],
+  "organizer": "ClickHouse with AWS and Langfuse",
+  "requirements": "См. сайт организатора",
+  "duration": "33 дн.",
+  "auto": true
+ },
+ {
+  "title": "QUESTCON CTF 2027",
+  "dates": "23.01.2027–24.01.2027",
+  "deadline": "22.01.2027",
+  "deadlineSort": "2027-01-22",
+  "format": "Онлайн",
+  "category": "Авто / CTF",
+  "audience": "См. правила на сайте",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "1–5",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "QUESTCON CTF 2027 — онлайн-соревнование по информационной безопасности в формате Jeopardy. Организатор — OWASP_PCCOE-CORE; событие проходит 23–24 января 2027 года.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://questcon.ctf7.com/"
+   },
+   {
+    "l": "Регистрация",
+    "u": "https://questcon.ctf7.com/console/"
+   }
+  ],
+  "organizer": "OWASP_PCCOE-CORE",
+  "requirements": "См. сайт организатора",
+  "duration": "2 дн.",
+  "auto": true
+ },
+ {
+  "title": "DevSprint 2027 - National Online Hackathon",
+  "dates": "даты не указаны",
+  "deadline": "24.12.2026",
+  "deadlineSort": "2026-12-24",
+  "format": "Онлайн",
+  "category": "Авто / hackathon",
+  "audience": "См. правила на сайте",
+  "status": "open",
+  "prize": "Победившие команды и призёры получат официальное признание IBM User Group Jaland",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "DevSprint 2027 — национальный онлайн-хакатон, заявки на участие принимаются до 24 декабря 2026 года. Победившие команды и призёры получат официальное признание IBM User Group Jalandhar, включая сертификаты; подробности о задачах и условиях участия в тексте отс",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://www.startupgrantsindia.com/competitions/devsprint-2027-national-online-hackathon"
+   }
+  ],
+  "organizer": "Не указан",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "Zoo Winter Makeathon",
+  "dates": "14.12.2026–28.12.2026",
+  "deadline": "—",
+  "deadlineSort": "2026-12-14",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "См. правила на сайте",
+  "status": "ongoing",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "EN",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Онлайн-мейкер-хакатон, где нужно решить проблему холодной погоды или неожиданную зимнюю дизайн-задачу в Zoo Design Studio. Регистрация открыта.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hack.contestprod.ru/"
+   }
+  ],
+  "organizer": "Не указан",
+  "requirements": "См. сайт организатора",
+  "duration": "15 дн.",
+  "auto": true
+ },
+ {
+  "title": "Varwin Хакатон 2026",
+  "dates": "даты не указаны",
+  "deadline": "20.02.2027",
+  "deadlineSort": "2027-02-20",
+  "format": "Не указан",
+  "category": "Авто / 3D",
+  "audience": "Всероссийский хакатон; возрастные, студенческие и иные ограничения в тексте не указаны.",
+  "status": "open",
+  "prize": "Упомянуты ценные призы; распределение и состав не указаны.",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Россия",
+  "note": "Всероссийский 3D/VR/AR-хакатон Varwin: участникам нужно разработать виртуальное приложение для ведущих российских компаний. Регистрация до 20 февраля, предусмотрены ценные призы.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "http://hackathons.varwin.com/varwin-hack-26"
+   }
+  ],
+  "organizer": "Varwin",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "Physical-Engineering's Last Exam: хакатон Google по ИИ-агентам для реальных инженерных задач",
+  "dates": "даты не указаны",
+  "deadline": "05.01.2027",
+  "deadlineSort": "2027-01-05",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "1-4 курс, магистратура",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "—",
+  "cost": "Бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Хакатон Google на платформе Kaggle по созданию ИИ-агентов для реальных инженерных задач. Приём заявок до 5 января 2027, онлайн, бесплатно, для студентов 1–4 курса и магистрантов.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hack.contestprod.ru/"
+   }
+  ],
+  "organizer": "Google (на платформе Kaggle)",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "Hack&Flag",
+  "dates": "25.11.2026",
+  "deadline": "—",
+  "deadlineSort": "2026-11-25",
+  "format": "Не указан",
+  "category": "Авто / CTF",
+  "audience": "Открыто для новичков и участников с опытом в кибербезопасности; ограничения по возрасту, статусу и региону не указаны.",
+  "status": "ongoing",
+  "prize": "Участники воркшопов получают сертификат; участники, набравшие требуемый минималь",
+  "prizeSort": 0,
+  "prizeNote": "сертификат, Skill-Based Open Badge, практические занятия с экспертами индустрии",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Не указано",
+  "note": "Бесплатная инициатива Hack&Flag по кибербезопасности объединяет 16 часов онлайн-воркшопов и финальный 4-часовой командный CTF, ожидаемый во второй половине января 2027 года. Открыта для новичков и участников с опытом; за участие в воркшопах выдаётся сертификат",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://enotice.vtools.ieee.org/public/214654"
+   },
+   {
+    "l": "Регистрация",
+    "u": "https://docs.google.com/forms/d/e/1FAIpQLSf79YfX_lmmh2CiB9LyscIinnc_-GFO77oHyfU3E5VhQOunhw/viewform"
+   }
+  ],
+  "organizer": "IEEE UNIVPM SB Executive Committee совместно со Student Branch of Università della Basilicata",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "VII Инженерный хакатон цифровых технологий «От идеи к проекту – 2027»",
+  "dates": "17.11.2026–16.03.2027",
+  "deadline": "—",
+  "deadlineSort": "2026-11-17",
+  "format": "Офлайн",
+  "category": "Авто / hackathon",
+  "audience": "См. правила на сайте",
+  "status": "ongoing",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Россия",
+  "note": "Хакатон инженерных цифровых технологий «От идеи к проекту – 2027» проходит в Университете Косыгина с 17 ноября 2026 года по 16 марта 2027 года. В тексте анонса нет деталей об этапах, требованиях к участникам и призах.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://rguk.ru/university/events/15412/"
+   }
+  ],
+  "organizer": "Не указан",
+  "requirements": "См. сайт организатора",
+  "duration": "120 дн.",
+  "auto": true
+ },
+ {
+  "title": "Varwin Хакатон 2027",
+  "dates": "даты не указаны",
+  "deadline": "20.09.2027",
+  "deadlineSort": "2027-09-20",
+  "format": "Не указан",
+  "category": "Авто / 3D",
+  "audience": "Участие для школьников и студентов.",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "RU",
+  "cost": "Не указана",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Не указано",
+  "note": "Всероссийский хакатон Varwin 2027 по 3D/AR- и VR-разработке для школьников и студентов. Регистрация и задание доступны до 20 сентября 2027 года.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "http://hackathons.varwin.com/"
+   }
+  ],
+  "organizer": "Varwin",
+  "requirements": "См. сайт организатора",
+  "duration": "—",
+  "auto": true
+ },
+ {
+  "title": "Craftable 3D Website Challenge",
+  "dates": "01.11.2026–31.12.2026",
+  "deadline": "—",
+  "deadlineSort": "2026-11-01",
+  "format": "Онлайн",
+  "category": "Авто / AI",
+  "audience": "См. правила на сайте",
+  "status": "ongoing",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "—",
+  "travel": "Нет данных",
+  "location": "Онлайн",
+  "note": "Бесплатный онлайн-челлендж по созданию одного 3D-сайта с помощью Craftable, AI-конструктора сайтов. Открыт для начинающих, связан с вебом, дизайном и играми.",
+  "links": [
+   {
+    "l": "Источник",
+    "u": "https://hack.contestprod.ru/"
+   }
+  ],
+  "organizer": "Не указан",
+  "requirements": "См. сайт организатора",
+  "duration": "61 дн.",
+  "auto": true
+ },
+ {
+  "title": "Kenya edition - CyberGame",
+  "dates": "01.03.2027–25.04.2027",
+  "deadline": "25.04.2027",
+  "deadlineSort": "2027-04-25",
+  "format": "Онлайн",
+  "category": "Авто / CyberGame",
+  "audience": "Kenya edition; в фрагменте ограничения участия не указаны.",
+  "status": "open",
+  "prize": "Призовой фонд не указан",
+  "prizeSort": 0,
+  "prizeNote": "",
+  "lang": "—",
+  "cost": "Не указана",
+  "team": "соло",
+  "travel": "Нет данных",
+  "location": "Kenya",
+  "note": "Онлайн-соревнование CyberGame Kenya edition: регистрация и игра стартуют 1 марта 2027 года и продолжаются 8 недель до 25 апреля 2027 года. Участие индивидуальное и полностью онлайн.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://cybergame.sk/ke/"
+   }
+  ],
+  "organizer": "CyberGame",
+  "requirements": "См. сайт организатора",
+  "duration": "56 дн.",
+  "auto": true
+ },
+ {
+  "title": "Hacklytics 2027: Digital Bloom · Data Science Hackathon at Georgia Tech",
+  "dates": "26.02.2027–28.02.2027",
+  "deadline": "20.01.2027",
+  "deadlineSort": "2027-01-20",
+  "format": "Офлайн",
+  "category": "Авто / Data Science",
+  "audience": "Ограничений по гражданству или региону в тексте нет.",
+  "status": "open",
+  "prize": "Детали призов будут объявлены ближе к событию: Best overall с объявляемым призов",
+  "prizeSort": 0,
+  "prizeNote": "менторство, воркшопы, командообразование",
+  "lang": "EN",
+  "cost": "бесплатно",
+  "team": "1–4",
+  "travel": "Нет данных",
+  "location": "Atlanta, USA",
+  "note": "Бесплатный 36-часовой очный хакатон по data science и AI в Georgia Tech в Атланте для студентов 18+. Треки: финансы, спортивная аналитика, здравоохранение и развлечения; еда, снеки и мерч покрываются организаторами.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://hacklytics.io/"
+   }
+  ],
+  "organizer": "Data Science @ Georgia Tech (DS@GT)",
+  "requirements": "См. сайт организатора",
+  "duration": "3 дн.",
+  "auto": true
+ },
+ {
+  "title": "XPLOITX 2027 - International Hybrid CTF",
+  "dates": "10.02.2027–11.02.2027",
+  "deadline": "05.02.2027",
+  "deadlineSort": "2027-02-05",
+  "format": "Гибрид",
+  "category": "Авто / CTF",
+  "audience": "Команды из РФ могут участвовать в International Division онлайн; National Division предназначен только для Индии.",
+  "status": "open",
+  "prize": "National Division: призы и трофеи; победители получают физические сертификаты, в",
+  "prizeSort": 0,
+  "prizeNote": "physical certificates, on-campus lab access, network credentials, Wi-Fi",
+  "lang": "EN",
+  "cost": "National (офлайн): ₹150 с участника (₹150/₹300/₹450/₹600 за команду 1–4 человека); International (онлайн): бесплатно",
+  "team": "1–4",
+  "travel": "Нет данных",
+  "location": "Chennai, India",
+  "note": "Международный гибридный CTF, в котором глобальные команды соревнуются удаленно через официальный онлайн-портал. Перед участием проводится Discord sync check-in.",
+  "links": [
+   {
+    "l": "Сайт",
+    "u": "https://eventopia.in/event/xploitx-2-0-international-cybersecurity-ctf-2027-2027-02-10-kwe"
+   }
+  ],
+  "organizer": "Department of Cyber Security, Prathyusha Engineering College, Tamil Nadu, India",
+  "requirements": "См. сайт организатора",
+  "duration": "2 дн.",
+  "auto": true
+ }
+]

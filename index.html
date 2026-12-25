@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хакатоны — таблица</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23111'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Arial' font-weight='700'%3EH%3C/text%3E%3C/svg%3E">
+<style>
+  :root{--ink:#111;--muted:#666;--line:#d9d9d9;--soft:#f4f4f4;--white:#fff}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--white);color:var(--ink);line-height:1.45;font-size:14px}
+  .wrap{max-width:1480px;margin:0 auto;padding:30px 20px 60px}
+  header.top{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:flex-end;margin-bottom:20px;border-bottom:2px solid var(--ink);padding-bottom:14px}
+  h1{font-size:clamp(24px,3.5vw,34px);line-height:1.1;margin:0 0 6px;letter-spacing:-.02em;font-weight:800}
+  .sub{color:var(--muted);font-size:13.5px;max-width:760px}
+  .updated{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:5px 10px;white-space:nowrap}
+
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:18px 0}
+  .stat{border:1px solid var(--line);padding:12px 14px;background:var(--white)}
+  .stat b{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+
+  .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:0 0 20px}
+  .member{display:flex;align-items:center;gap:14px;border:1px solid var(--ink);padding:14px 16px;background:var(--white)}
+  .member .avatars{display:flex;gap:8px;flex:0 0 auto}
+  .member img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:1px solid var(--ink);flex:0 0 64px}
+  .member .avatars img{width:56px;height:56px;flex:0 0 56px}
+  .member .m-name{font-weight:800;font-size:15px;margin-bottom:2px}
+  .member .m-role{font-size:12.5px;color:var(--muted);line-height:1.35}
+  .member .m-tag{display:inline-block;margin-top:6px;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--ink);padding:1px 7px}
+
+  .panel{border:1px solid var(--line);padding:14px;margin-bottom:16px;background:var(--white)}
+  .controls{display:grid;grid-template-columns:2fr repeat(6,minmax(115px,1fr));gap:10px;align-items:end}
+  @media(max-width:1200px){.controls{grid-template-columns:1fr 1fr 1fr}}
+  @media(max-width:700px){.controls{grid-template-columns:1fr 1fr}}
+  @media(max-width:480px){.controls{grid-template-columns:1fr}}
+  label.f{display:flex;flex-direction:column;gap:5px;font-size:11.5px;color:var(--muted);font-weight:600;letter-spacing:.02em}
+  input[type=search],select{width:100%;background:var(--white);color:var(--ink);border:1px solid var(--ink);border-radius:0;padding:8px 10px;font-size:13.5px;outline:none}
+  input[type=search]:focus,select:focus{outline:2px solid var(--ink);outline-offset:-1px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .chip{border:1px solid var(--ink);background:var(--white);color:var(--ink);border-radius:0;padding:6px 12px;font-size:13px;cursor:pointer;user-select:none;display:inline-flex;gap:6px;align-items:center}
+  .chip:hover{background:var(--soft)}
+  .chip.active{background:var(--ink);color:var(--white);font-weight:600}
+  .chip .cnt{opacity:.7;font-size:11px}
+
+  .tablebox{border:1px solid var(--ink); overflow:visible; background:var(--white)}
+  table{border-collapse:collapse;width:100%;min-width:0;table-layout:fixed;font-size:13px}
+  thead th{background:var(--soft);color:var(--ink);font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;text-align:left;padding:9px 8px;border-bottom:1px solid var(--ink);cursor:pointer;white-space:normal;line-height:1.25;user-select:none;vertical-align:bottom}
+  thead th .arr{opacity:.5;font-size:10px;margin-left:3px}
+  tbody td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere;word-break:break-word}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:hover{background:#fafafa}
+  .t-title{font-weight:700;font-size:13.5px;line-height:1.3}
+  .t-note{color:var(--muted);font-size:11.5px;margin-top:4px;line-height:1.35}
+  .badge{display:inline-block;padding:2px 7px;font-size:10.5px;font-weight:700;white-space:normal;border:1px solid var(--ink);line-height:1.3}
+  .b-open{background:var(--ink);color:var(--white)}
+  .b-ongoing{background:var(--white);color:var(--ink)}
+  .b-watch{background:var(--soft);color:var(--ink);border-style:dashed}
+  .b-closed{background:var(--white);color:#888;border-color:#bbb}
+  .tag{display:inline-block;padding:1px 6px;border:1px solid var(--line);font-size:11px;color:var(--ink);white-space:normal}
+  .lang{font-weight:700;font-size:12px;white-space:normal}
+  .loc{color:var(--ink);font-size:12px;margin-top:4px;line-height:1.35}
+  .travel{color:var(--muted);font-size:11px;margin-top:4px;line-height:1.35}
+  .links a{display:inline-block;color:var(--ink);text-decoration:underline;font-weight:600;font-size:12px;margin:0 8px 4px 0;white-space:normal}
+  .links a:hover{text-decoration:none;background:var(--ink);color:var(--white)}
+  .detailbtn{margin-top:4px;display:inline-block;background:var(--white);border:1px solid var(--ink);color:var(--ink);border-radius:0;padding:4px 8px;font-size:11.5px;font-weight:600;cursor:pointer}
+  .detailbtn:hover{background:var(--ink);color:var(--white)}
+  .prize{font-weight:800;white-space:normal;font-size:12.5px;line-height:1.3}
+  .prize-note{color:var(--muted);font-size:11px;margin-top:4px;line-height:1.35}
+  .cost{font-size:12px;font-weight:700;white-space:normal}
+  .muted{color:var(--muted)}
+  .dates b{font-weight:700;font-size:12px;line-height:1.3}
+  .deadline{font-size:11px;color:var(--muted);margin-top:3px;line-height:1.3}
+  @media(max-width:1000px){
+    thead{display:none}
+    table,tbody,tr,td{display:block;width:100%}
+    tbody tr{border-bottom:1px solid var(--ink);padding:12px 10px}
+    tbody tr:last-child{border-bottom:none}
+    tbody td{border:none;padding:4px 0;display:flex;gap:10px;align-items:flex-start}
+    tbody td::before{content:attr(data-label);flex:0 0 120px;font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);padding-top:2px;line-height:1.3}
+    tbody td:first-child{display:block;padding-bottom:8px}
+    tbody td:first-child::before{display:none}
+    .detailbtn{display:block;width:max-content}
+  }
+  .empty{padding:36px;text-align:center;color:var(--muted)}
+  footer{margin-top:18px;color:var(--muted);font-size:12px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px}
+
+  .overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;padding:20px;z-index:50}
+  .overlay.show{display:flex}
+  .modal{width:min(760px,100%);max-height:88vh;overflow:auto;background:var(--white);border:1px solid var(--ink);padding:24px}
+  .modal h2{margin:0 0 8px;font-size:21px;letter-spacing:-.01em;padding-right:36px;font-weight:800}
+  .modal .close{float:right;background:var(--white);border:1px solid var(--ink);color:var(--ink);width:32px;height:32px;cursor:pointer;font-size:18px;line-height:1}
+  .modal .close:hover{background:var(--ink);color:var(--white)}
+  .m-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+  @media(max-width:560px){.m-grid{grid-template-columns:1fr}}
+  .m-cell{border:1px solid var(--line);padding:10px 12px}
+  .m-cell .k{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px}
+  .m-cell .v{font-size:13.5px;font-weight:600}
+  .m-block{border:1px solid var(--line);padding:12px 14px;margin-top:8px}
+  .m-block .k{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:4px}
+  .m-links{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  .m-links a{display:inline-block;background:var(--ink);color:var(--white);text-decoration:none;font-weight:700;font-size:13px;padding:8px 14px}
+  .m-links a:hover{background:#333}
+  .m-links a.ghost{background:var(--white);border:1px solid var(--ink);color:var(--ink)}
+  .m-links a.ghost:hover{background:var(--soft)}
+
+  .quick{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px;padding-top:9px;border-top:1px dashed var(--line)}
+  .quick .qbtn{border:1px solid var(--ink);background:var(--white);color:var(--ink);padding:4px 10px;font-size:12px;cursor:pointer;user-select:none}
+  .quick .qbtn:hover{background:var(--soft)}
+  .quick .qbtn.active{background:var(--ink);color:var(--white);font-weight:700}
+  .quick .qbtn .cnt{opacity:.65;font-size:10.5px;margin-left:4px}
+  .t-meta{font-size:11px;color:#444;margin-top:5px;line-height:1.35}
+  .t-tags{margin-top:5px}
+  .t-tags span{display:inline-block;font-size:10px;border:1px solid #ccc;padding:1px 5px;margin:0 4px 3px 0;color:#333;background:#fafafa}
+  .track-badge{display:inline-block;margin-top:5px;font-size:10.5px;border:1px solid #111;padding:1px 6px;background:#111;color:#fff}
+  .track-badge.think{background:#fff;color:#111;border-style:dashed}
+  .track-badge.skip{background:#fff;color:#777;border-color:#bbb}
+  .countdown{font-size:11px;font-weight:700;color:#111;margin-top:3px}
+  .countdown.soon{border-bottom:1px solid #111}
+  .countdown.over{color:#888;font-weight:400}
+  .icsbtn{background:none;border:none;padding:0;color:var(--ink);text-decoration:underline;font-weight:600;font-size:12px;cursor:pointer;margin:0 8px 4px 0}
+  .icsbtn:hover{text-decoration:none}
+  .modal .tracker{border:1px solid var(--ink);padding:13px 14px;margin-top:14px}
+  .modal .tracker h3{margin:0 0 10px;font-size:14px;text-transform:uppercase;letter-spacing:.05em}
+  .tr-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:560px){.tr-grid{grid-template-columns:1fr}}
+  .tr-grid label{display:flex;flex-direction:column;gap:4px;font-size:11px;color:var(--muted);font-weight:600}
+  .tr-grid select,.tr-grid textarea,.tr-grid input[type=text]{width:100%;border:1px solid var(--ink);padding:7px 9px;font-size:13px;background:#fff;color:#111;border-radius:0;font-family:inherit}
+  .tr-members{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;font-size:12.5px}
+  .tr-members label{display:inline-flex;gap:5px;align-items:center;cursor:pointer}
+  .tr-note{display:flex;flex-direction:column;gap:4px;font-size:11px;color:var(--muted);font-weight:600;margin-top:10px}
+  .tr-note textarea{min-height:60px;resize:vertical}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="panel">
+    <div class="controls">
+      <label class="f">Поиск
+        <input type="search" id="q" placeholder="Название, приз, город, язык, тег…" autocomplete="off">
+      </label>
+      <label class="f">Категория
+        <select id="cat"><option value="">Все категории</option></select>
+      </label>
+      <label class="f">Формат
+        <select id="fmt"><option value="">Любой формат</option></select>
+      </label>
+      <label class="f">Кто может
+        <select id="aud"><option value="">Все</option></select>
+      </label>
+      <label class="f">Язык
+        <select id="lang"><option value="">Любой язык</option></select>
+      </label>
+      <label class="f">Стоимость
+        <select id="cost"><option value="">Любая</option></select>
+      </label>
+      <label class="f">Сортировка
+        <select id="sort">
+          <option value="status">По статусу</option>
+          <option value="deadline">По дедлайну</option>
+          <option value="title">По названию</option>
+          <option value="prize">По призу</option>
+        </select>
+      </label>
+    </div>
+    <div class="chips" id="statusChips"></div>
+    <div class="quick" id="quickChips"></div>
+  </div>
+
+  <div class="tablebox">
+    <table>
+      <colgroup>
+        <col style="width:21%">
+        <col style="width:9%">
+        <col style="width:12%">
+        <col style="width:15%">
+        <col style="width:5%">
+        <col style="width:9%">
+        <col style="width:7%">
+        <col style="width:11%">
+        <col style="width:11%">
+      </colgroup>
+      <thead>
+        <tr>
+          <th data-k="title">Событие <span class="arr"></span></th>
+          <th data-k="status">Статус <span class="arr"></span></th>
+          <th data-k="dates">Даты и дедлайн <span class="arr"></span></th>
+          <th data-k="format">Формат и локация <span class="arr"></span></th>
+          <th data-k="lang">Язык <span class="arr"></span></th>
+          <th data-k="audience">Кто может / команда <span class="arr"></span></th>
+          <th data-k="cost">Стоимость <span class="arr"></span></th>
+          <th data-k="prize">Приз <span class="arr"></span></th>
+          <th>Ссылки</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+    <div class="empty" id="empty" style="display:none">Ничего не найдено — попробуйте изменить фильтры.</div>
+  </div>
+
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+</div>
+
+<script>
+const DATA = [
+  // ===== КОМАНДНЫЕ / ОТКРЫТА РЕГИСТРАЦИЯ =====
+  {title:"Speed Demon II: Golden Gate Grand Prix", dates:"29.01–01.02.2027", deadline:"старт 29.01.2027", deadlineSort:"2027-01-29", format:"Онлайн", category:"AI / Код", audience:"Команда 1–4", status:"open", prize:"$36 100", prizeSort:36100, location:"Онлайн", note:"Оптимизация кода, ИИ-агенты разрешены; участникам из РФ призы в рублях на карту или криптой.", links:[{l:"Регистрация",u:"https://speeddemon.dev/2027/register/"},{l:"Анонс",u:"https://t.me/hackathonsrus/1674"}]},
+  {title:"Hack-Nation Global AI Hackathon 8", dates:"27–28.02.2027", deadline:"открыта", deadlineSort:"2027-02-27", format:"Гибрид", category:"AI / Код", audience:"Команда 1–4", status:"open", prize:"$30 000", prizeSort:30000, location:"Онлайн + 18 городов (Париж, Берлин…)", note:"Онлайн из любой точки; офлайн-хабы в 18 городах. Россиянам участие разрешено.", links:[{l:"Сайт",u:"https://hack-nation.ai/"}]},
+  {title:"Hackathon CodeGryphon", dates:"25.03.2027", deadline:"13.03.2027", deadlineSort:"2027-03-13", format:"Онлайн", category:"AI / Код", audience:"Команда", status:"open", prize:"111 000 ₽", prizeSort:111000, location:"Онлайн", note:"Онлайн-хакатон с призом в рублях; условия для РФ разрешены.", links:[{l:"Сайт",u:"https://hackathon.codegryphon.self.team/"}]},
+  {title:"SECUR AIHACK 2027", dates:"18–19.02.2027", deadline:"открыта", deadlineSort:"2027-02-18", format:"Офлайн", category:"AI / Кибербез", audience:"Команда", status:"open", prize:"Бесплатно, менторы", prizeSort:0, location:"Минск, Беларусь (Falcon Club)", note:"Форум-хакатон на стыке ИИ и кибербезопасности, кейс «агент в контуре». Перелёт/проживание за свой счёт.", links:[{l:"Сайт",u:"https://mersis.by/secur-aihack-2027/"}]},
+  {title:"RoboScience Hackathon 2027", dates:"19–21.02.2027", deadline:"18.02.2027", deadlineSort:"2027-02-18", format:"Гибрид", category:"AI / Роботы", audience:"Студенты 14–30", status:"open", prize:"Проектные треки", prizeSort:0, location:"Москва, Тверская 7", note:"Команда до 5 человек, нужен базовый Python; школьники и студенты 1–4 курсов. Подходит Даше, Максу и Луке.", links:[{l:"Сайт",u:"https://wiki.appliedrobotics.ru/challenges/RoboScienceHackathon/2027/"}]},
+  {title:"AI4Life Hackathon — Season One", dates:"13–14.01.2027", deadline:"уточнить на сайте", deadlineSort:"2027-01-13", format:"Онлайн", category:"AI / Код", audience:"Команда", status:"open", prize:"Токены и compute-кредиты", prizeSort:0, location:"Онлайн", note:"AI for drug discovery; денежные и токен-аллокации, кредиты Vecura, сертификаты.", links:[{l:"Сайт",u:"https://hackathonhub.eu/events/ai4life-hackathon-season-one-2027"}]},
+  {title:"PICO Space Program: Build with AI", dates:"до 01.02.2027", deadline:"01.02.2027", deadlineSort:"2027-02-01", format:"Гибрид", category:"AI / XR", audience:"Команда", status:"open", prize:"$50 000", prizeSort:50000, location:"Гибрид", note:"Треки Android/Kotlin и Unity/C#; PICO-гарнитура не обязательна, тестирование через эмулятор.", links:[{l:"Сайт",u:"https://hackathonhub.eu/events/pico-space-program-build-with-ai-competition-2026"}]},
+  {title:"START Hack 2027 | Start the Avalanche", dates:"17–19.03.2027", deadline:"28.02.2027", deadlineSort:"2027-02-28", format:"Офлайн", category:"AI / Код", audience:"Команда", status:"open", prize:"10 000 CHF", prizeSort:0, location:"Санкт-Галлен, Швейцария", note:"Офлайн в Швейцарии; Россиянам участие разрешено, дорога за свой счёт.", links:[{l:"Сайт",u:"https://www.startglobal.org/start-hack"}]},
+  {title:"DeveloperWeek 2027 Hackathon", dates:"25.01–11.02.2027 (онлайн) + 09–11.02 Santa Clara", deadline:"открыта", deadlineSort:"2027-01-25", format:"Гибрид", category:"AI / Код", audience:"Команда", status:"open", prize:"$11 000", prizeSort:11000, location:"Онлайн + Санта-Клара, США", note:"Challenge-driven хакатон, регистрация на Devpost; онлайн-часть доступна из любой точки.", links:[{l:"Devpost",u:"https://developerweek-2027-hackathon.devpost.com/"}]},
+  {title:"Varwin Хакатон 2027", dates:"сезон 2027", deadline:"20.09.2027", deadlineSort:"2027-09-20", format:"Гибрид", category:"XR / 3D", audience:"Школьники и студенты", status:"open", prize:"Призы", prizeSort:0, location:"Гибрид", note:"Всероссийский хакатон по 3D/AR/VR-разработке; регистрация открыта, задание до 20 сентября.", links:[{l:"Сайт",u:"http://hackathons.varwin.com/"}]},
+  {title:"ESA XR Hackathon 2027", dates:"старт 01.03.2027", deadline:"25.02.2027", deadlineSort:"2027-02-25", format:"Гибрид", category:"XR / Космос", audience:"Команда", status:"open", prize:"Уточнить", prizeSort:0, location:"Гибрид", note:"XR-хакатон Европейского космического агентства; условия для РФ отдельно не проверены.", links:[{l:"Анонс",u:"https://www.facebook.com/EuropeanSpaceAgency/posts/1606874584807955/"}]},
+  {title:"TalentNorth Hackathon", dates:"19.01.2027", deadline:"05.01.2027", deadlineSort:"2027-01-05", format:"Гибрид", category:"Другое", audience:"Команда", status:"open", prize:"Уточнить", prizeSort:0, location:"Будё, Тромсё, Лулео, Умео, Рованиеми, Оулу", note:"Северный регион; условия для иностранных участников уточнять.", links:[{l:"Сайт",u:"https://www.interregaurora.eu/events/how-can-the-nordic-arctic-become-a-more-attractive-place-to-live-study-and-work-in-talentnorth-hackathon-19-january-2027/"}]},
+  {title:"Odoo x JG University Hackathon 2027", dates:"виртуальный раунд 02.01.2027", deadline:"27.12.2026", deadlineSort:"2026-12-27", format:"Онлайн", category:"AI / Код", audience:"Команда", status:"open", prize:"Призы и трудоустройство", prizeSort:0, location:"Онлайн (Индия)", note:"Odoo-хакатон, виртуальный раунд 8 часов; регистрация открыта до 27.12.2026, подробные правила — на сайте Odoo.", links:[{l:"Регистрация",u:"https://hackathon.odoo.com/event/odoo-x-jg-university-hackathon-2027-41/register"}]},
+  {title:"Quantumard National Hackathon 2027", dates:"фаза 1 — идея", deadline:"10.01.2027", deadlineSort:"2027-01-10", format:"Онлайн", category:"AI / Код", audience:"Студенты", status:"open", prize:"₹5 Lakh+", prizeSort:0, location:"Онлайн (Индия)", note:"Фаза 1 бесплатная, достаточно идеи, без прототипа.", links:[{l:"Сайт",u:"https://qnh.quantumard.com/"}]},
+
+  // ===== 1С И СТУДЕНЧЕСКИЕ =====
+  {title:"Олимпиада по программированию на «1С:Предприятие»", dates:"Заочно: 01.12.2026–16.03.2027; финал 24.04.2027, Москва", deadline:"16.03.2027", deadlineSort:"2027-03-16", format:"Онлайн + финал", category:"1С", audience:"Студенты 18+, индивидуально", status:"open", prize:"150 000 / 100 000 ₽; до 1 000 000 ₽", prizeSort:1000000, location:"Онлайн, финал — Москва", note:"Студенты 1-го высшего или СПО, бесплатно. Два трека: студенческий и индустриальный. Проезд финалистам оплачивает 1С.", links:[{l:"student.1c.ru",u:"https://student.1c.ru/"}]},
+  {title:"Конкурс по «1С:Бухгалтерии 8»", dates:"Заочно: 01.12.2026–16.03.2027; финал 24.04.2027", deadline:"16.03.2027", deadlineSort:"2027-03-16", format:"Онлайн + финал", category:"1С", audience:"Студенты 18+, индивидуально", status:"open", prize:"30 000–250 000 ₽", prizeSort:250000, location:"Онлайн, финал — Москва", note:"В рамках студенческих 1С:Соревнований; бесплатно, индивидуально, проезд и проживание финалистам за счёт 1С.", links:[{l:"student.1c.ru",u:"https://student.1c.ru/"},{l:"Положение",u:"https://www.1c-profile.ru/about/news/mezhdunarodnyy-professionalnyy-konkurs-po-1s-bukhgalterii-8-vserossiyskiy-etap-v-ramkakh-studenchesk/"}]},
+  {title:"Студенческий конкурс 1С:ИТС 2026/2027", dates:"сезон 2026/2027", deadline:"открыта", deadlineSort:"2027-03-01", format:"Онлайн", category:"1С", audience:"Студенты вузов и колледжей", status:"open", prize:"Сертификаты и призы", prizeSort:0, location:"Онлайн", note:"Самый простой вход в 1С: конкурс про знание ИС 1С:ИТС и сервисов, без тяжёлого программирования.", links:[{l:"Регистрация",u:"https://student.its.1c.ru/public/page/register"}]},
+  {title:"1C AI Startup Challenge («1С: ИИ ВЫЗОВ»)", dates:"до 24.01.2027", deadline:"24.01.2027", deadlineSort:"2027-01-24", format:"Онлайн", category:"1С / AI", audience:"Стартапы и команды с продуктом", status:"open", prize:"Грант до 10 млн ₽", prizeSort:10000000, location:"Онлайн (Сколково + Группа 1С)", note:"Нужны продукт и права на код; фокус — ИИ для бизнеса, решений и платформы 1С.", links:[{l:"Заявка",u:"https://1c-ai.sk.ru/zayavka/"}]},
+  {title:"Снежный Гик-батл", dates:"до 30.12.2026", deadline:"30.12.2026", deadlineSort:"2026-12-30", format:"Онлайн", category:"Спортпрограммирование", audience:"Все", status:"open", prize:"Призы от Сбера", prizeSort:0, location:"Онлайн", note:"Соревнование от Сбера и Phystech.Genesis: траектории снежков формулами. Скорее олимпиада, чем хакатон.", links:[{l:"Codenrock",u:"https://codenrock.com/contests/snezhnyy-gik-batl"}]},
+  {title:"CodeRun Winter Challenge 2026", dates:"07–18.12.2026", deadline:"18.12.2026", deadlineSort:"2026-12-18", format:"Онлайн", category:"Спортпрограммирование", audience:"Индивидуально", status:"open", prize:"Мерч, разбор резюме", prizeSort:0, location:"Онлайн (Яндекс)", note:"Ежедневные алгоритмические задачи на 11 языках; топ-100 — разбор резюме рекрутерами.", links:[{l:"Codenrock",u:"https://codenrock.com/contests/coderun-winter-challenge-2026"}]},
+
+  // ===== CTF =====
+  {title:"QUESTCON CTF 2027", dates:"23–24.01.2027", deadline:"22.01.2027", deadlineSort:"2027-01-22", format:"Онлайн", category:"CTF", audience:"Команда 1–5", status:"open", prize:"Бесплатно", prizeSort:0, location:"Онлайн", note:"Классический CTF, допускаются участники из РФ.", links:[{l:"Сайт",u:"https://questcon.ctf7.com/"}]},
+  {title:"CyberSlayer CTF 2027", dates:"21–22.01.2027", deadline:"21.01.2027", deadlineSort:"2027-01-21", format:"Онлайн", category:"CTF", audience:"Соло или 1–3", status:"open", prize:"45 000 INR", prizeSort:0, location:"Онлайн (Индия)", note:"Приз в индийских рупиях, сертификаты участия; бесплатно.", links:[{l:"Сайт",u:"https://cyberslayer.ctf7.com"},{l:"Регистрация",u:"https://unstop.com/competitions/cyberslayer-ctf-2027-kasegaon-education-societys-rajarambapu-institute-of-technology-rit-sangli-1834798"}]},
+  {title:"XPLOITX 2027 — International Hybrid CTF", dates:"10–11.02.2027", deadline:"05.02.2027", deadlineSort:"2027-02-05", format:"Гибрид", category:"CTF", audience:"Команда 1–4", status:"open", prize:"Международный онлайн — бесплатно", prizeSort:0, location:"Ченнаи + онлайн", note:"Для РФ доступен международный онлайн-трек бесплатно.", links:[{l:"Сайт",u:"https://eventopia.in/event/xploitx-2-0-international-cybersecurity-ctf-2027-2027-02-10-kwe"}]},
+  {title:"Microsoft x WiCyS Capture the Flag 2027", dates:"14.01.2027", deadline:"21.12.2026", deadlineSort:"2026-12-21", format:"Онлайн", category:"CTF", audience:"Команда", status:"open", prize:"Уточнить", prizeSort:0, location:"Онлайн", note:"CTF от Microsoft и WiCyS.", links:[{l:"Сайт",u:"https://www.wicys.org/benefits/capture-the-flag/"}]},
+  {title:"JordanSec CTF 2027", dates:"15–16.01.2027", deadline:"открыта", deadlineSort:"2027-01-15", format:"Онлайн", category:"CTF", audience:"Команда", status:"open", prize:"Уточнить", prizeSort:0, location:"Онлайн (Иордания)", note:"Для РФ участие разрешено.", links:[{l:"Сайт",u:"https://ctf.jordansec.org/"}]},
+  {title:"Rawstrix CTF 2027", dates:"26–27.01.2027", deadline:"открыта", deadlineSort:"2027-01-26", format:"Онлайн", category:"CTF", audience:"Соло или 1–4", status:"open", prize:"Бесплатно", prizeSort:0, location:"Онлайн", note:"Для РФ участие разрешено.", links:[{l:"Сайт",u:"https://rawstrix.com/ctf/"}]},
+  {title:"UofTCTF 2027", dates:"09–11.01.2027", deadline:"открыта", deadlineSort:"2027-01-09", format:"Онлайн", category:"CTF", audience:"Команда", status:"open", prize:"Уточнить", prizeSort:0, location:"Онлайн (Канада)", note:"CTF университета Торонто.", links:[{l:"Сайт",u:"https://ctf.uoftctf.org/"}]},
+  {title:"BearcatCTF 2027", dates:"06–07.01.2027", deadline:"открыта", deadlineSort:"2027-01-06", format:"Онлайн", category:"CTF", audience:"Команда", status:"open", prize:"Уточнить", prizeSort:0, location:"Онлайн", note:"CTF; для РФ участие разрешено.", links:[{l:"Сайт",u:"https://bearcatctf.io/"}]},
+  {title:"Magnet Virtual Summit CTF 2027", dates:"11.02.2027", deadline:"открыта", deadlineSort:"2027-02-11", format:"Онлайн", category:"CTF", audience:"Команда", status:"open", prize:"Бесплатно", prizeSort:0, location:"Онлайн", note:"Форензика/ИБ, бесплатное участие.", links:[{l:"Сайт",u:"https://www.magnetforensics.com/blog/registration-is-open-for-magnet-virtual-summit-2027/"}]},
+  {title:"New Year CSF CTF", dates:"20.12.2026", deadline:"19.12.2026", deadlineSort:"2026-12-19", format:"Офлайн", category:"CTF", audience:"Команда", status:"open", prize:"Уточнить", prizeSort:0, location:"Воронеж", note:"Офлайн-CTF, осталось мало времени.", links:[{l:"Сайт",u:"https://hackrus.ru/1418"}]},
+
+  // ===== КИТАЙ / АЗИЯ =====
+  {title:"Hong Kong Techathon+ 11th Edition", dates:"Финал 28–31.01.2027", deadline:"11.01.2027", deadlineSort:"2027-01-11", format:"Офлайн", category:"Китай / Азия", audience:"Студенты вузов-партнёров", status:"open", prize:"Призы + HK$100k seed", prizeSort:0, location:"Гонконг, Science Park", note:"Только студенты/выпускники/исследователи вузов-соорганизаторов (15 вузов ГК + партнёры). Питч-дек 10–20 стр., перелёт не оплачивается.", links:[{l:"Сайт",u:"https://www.hktechathon.com/"}]},
+  {title:"Huawei ICT Competition 2026–2027", dates:"Региональные финалы → глобальный финал в Шэньчжэне (июнь 2027)", deadline:"зависит от страны (в основном закрыта)", deadlineSort:"2026-12-31", format:"Гибрид", category:"Китай / Азия", audience:"Студенты Huawei ICT Academy", status:"open", prize:"Глобальный финал в Шэньчжэне", prizeSort:0, location:"Шэньчжэнь, Китай", note:"Студенческая ICT-олимпиада Huawei; регистрация через вуз — уточнить в ЦУ и вузе Даши, есть ли ICT Academy.", links:[{l:"Сайт",u:"https://www.huawei.com/minisite/ict-competition-2025-2026-global/en/index.html"}]},
+  {title:"Shenzhen International FinTech Competition (FinTechathon) 2027", dates:"Финал ориентировочно ноябрь 2027; анонс — февраль 2027", deadline:"ожидается в феврале 2027", deadlineSort:"2027-02-15", format:"Офлайн", category:"Китай / Азия", audience:"Студенты вузов вне Китая", status:"watch", prize:"RMB 250 000 + перелёт и отель финалистам", prizeSort:250000, location:"Шэньчжэнь, Китай", note:"Лучший вариант «съездить в Китай» для студентов: финалистам оплачивают международный перелёт и проживание. 2026-й прошёл, ждём анонс 2027.", links:[{l:"Пример 2026",u:"https://ird.oou.cmu.ac.th/2026-shenzhen-international-fintech-competition/"}]},
+  {title:"AdventureX 2027 (крупнейший хакатон Китая)", dates:"Обычно июль (2026: 22–26 июля, Ханчжоу)", deadline:"регистрация ещё не открыта", deadlineSort:"2027-04-01", format:"Офлайн", category:"Китай / Азия", audience:"Команда, открыто для всех", status:"watch", prize:"Компенсация перелёта/поезда", prizeSort:0, location:"Ханчжоу, Китай", note:"Независимый некоммерческий хакатон, открыт для международных участников; следить за анонсом регистрации весной 2027.", links:[{l:"Instagram",u:"https://www.instagram.com/adventurex_plan/"},{l:"LinkedIn",u:"https://uk.linkedin.com/company/adventurex-team"}]},
+  {title:"HackMIT China 2027", dates:"26–28.03.2027", deadline:"уточнить", deadlineSort:"2027-03-26", format:"Офлайн", category:"Китай / Азия", audience:"Школьники 7–12 классы", status:"open", prize:"36-часовой хакатон, платное участие", prizeSort:0, location:"Китай", note:"Только для школьников 7–12 классов; перелёт не покрывается. Вашей взрослой команде не подходит.", links:[{l:"Сайт",u:"https://china.hackmit.org/"}]},
+  {title:"ICOA 2027 Hainan — International Cyber Olympiad in AI", dates:"12–18.07.2027", deadline:"через аккредитованные нац. организации", deadlineSort:"2027-07-12", format:"Офлайн", category:"Китай / Азия", audience:"Школьники (secondary school)", status:"watch", prize:"Медали + AI-хакатон", prizeSort:0, location:"Хайнань, Китай", note:"Только школьники в составе национальных делегаций; безвизовый въезд на Хайнань до 30 дней.", links:[{l:"Сайт",u:"https://icoa-official.org/2027-hainan/"}]},
+
+  // ===== ЖДЁМ АНОНС =====
+  {title:"Цифровой прорыв (новый сезон)", dates:"даты сезона не объявлены", deadline:"—", deadlineSort:"2027-06-01", format:"Гибрид", category:"Россия / Код", audience:"Команда", status:"watch", prize:"Кейсы партнёров", prizeSort:0, location:"Дистант + Омск/гибрид", note:"Проект президентской платформы «Россия — страна возможностей», 14–35 лет; следить за новым сезоном на rsv.ru.", links:[{l:"rsv.ru",u:"https://rsv.ru/competitions/project/1/db2e038a-d19b-42fe-b894-14f9d85dc4a8/"}]},
+  {title:"Студенческий хакатон MAX (новый сезон)", dates:"сезон 2026 завершён 29.10.2026; ждём новый", deadline:"—", deadlineSort:"2027-06-02", format:"Офлайн/онлайн", category:"Россия / Код", audience:"Студенты", status:"watch", prize:"5 000 000 ₽", prizeSort:5000000, location:"Казань и др.", note:"Чат-боты и мини-приложения для мессенджера MAX; организаторы — MAX, Минобрнауки, VK Education. Ловить анонс нового сезона.", links:[{l:"hacklist.ru",u:"https://hacklist.ru/"}]},
+  {title:"Хакатон ЛЦТ 2027 («Лидеры цифровой трансформации»)", dates:"сезон 2027, даты не объявлены", deadline:"—", deadlineSort:"2027-06-03", format:"Гибрид", category:"Россия / Код", audience:"Команда 2–5", status:"watch", prize:"40 000 000 ₽", prizeSort:40000000, location:"Москва", note:"Самый масштабный хакатон Москвы; регистрация 2026 закрылась 14.09.2026 — ждём 2027.", links:[{l:"i.moscow/lct",u:"https://i.moscow/lct"}]},
+  {title:"Хакатон Московского транспорта 2027", dates:"сезон 2027, даты не объявлены", deadline:"—", deadlineSort:"2027-06-04", format:"Гибрид", category:"Россия / Код", audience:"Команда 3–5", status:"watch", prize:"4 000 000 ₽", prizeSort:4000000, location:"Москва", note:"Финал 2026 прошёл 04.10.2026; ждём новый сезон. Хорошо заходит под 1С/транспорт/фронт.", links:[{l:"i.moscow",u:"https://i.moscow/events"}]},
+  {title:"YADRO SoC Design Challenge", dates:"2027 (регистрация в 2027)", deadline:"—", deadlineSort:"2027-06-05", format:"Офлайн", category:"Россия / Железо", audience:"Студенты и инженеры", status:"watch", prize:"Уточнить", prizeSort:0, location:"Москва", note:"Хакатон по проектированию микропроцессоров на RISC-V; регистрация откроется в 2027.", links:[{l:"edu.yadro.com",u:"https://edu.yadro.com/events/"}]},
+  {title:"Альфа-Будущее Хакатон (новый сезон)", dates:"сезон 2026 завершён; ждём новый", deadline:"—", deadlineSort:"2027-06-06", format:"Гибрид", category:"Россия / Код", audience:"Студенты и выпускники IT", status:"watch", prize:"Призы и стажировки", prizeSort:0, location:"Москва/онлайн", note:"ИИ, ML, Data Science; следить за анонсом нового сезона в Telegram.", links:[{l:"t.me/alfastudents",u:"https://t.me/s/alfastudents"}]},
+  {title:"2026 Hackathon — The New Democratic Pact for Europe", dates:"даты не указаны", deadline:"—", deadlineSort:"2027-06-07", format:"Не указан", category:"Другое", audience:"Команда", status:"watch", prize:"Бесплатно, оплата проезда", prizeSort:0, location:"Совет Европы", note:"Даты и условия не объявлены; участие бесплатное, оплата проезда.", links:[{l:"Сайт",u:"https://www.coe.int/en/web/new-democratic-pact-for-europe/2026-hackathon"}]},
+
+  // ===== ИДЁТ СЕЙЧАС / ИЗ УТРЕННЕГО ОТЧЁТА =====
+  {title:"BeachHack Season 8", dates:"30.11.2026–07.02.2027", deadline:"—", deadlineSort:"2027-02-07", format:"Офлайн", category:"Другое", audience:"Команда", status:"ongoing", prize:"$11 000 + поддержка путешествий", prizeSort:11000, location:"Триссур, Индия", note:"Из утреннего отчёта; идёт, но потребуется поездка в Индию.", links:[{l:"Источник",u:"https://www.hackathonradar.com/discover/with-travel-support"}]},
+  {title:"Hack Uttar Pradesh 2026", dates:"17.11.2026–17.01.2027", deadline:"—", deadlineSort:"2027-01-17", format:"Гибрид", category:"Другое", audience:"Команда", status:"ongoing", prize:"$5 000 + поддержка путешествий", prizeSort:5000, location:"Канпур, Индия", note:"Из утреннего отчёта; гибрид, офлайн в Индии.", links:[{l:"Источник",u:"https://www.hackathonradar.com/discover/with-travel-support"}]},
+  {title:"HackCrypt 2.0: Beyond the Red Line", dates:"07–21.12.2026", deadline:"—", deadlineSort:"2026-12-21", format:"Офлайн", category:"CTF", audience:"Команда", status:"ongoing", prize:"$1 000 + поддержка путешествий", prizeSort:1000, location:"Мумбаи, Индия", note:"Заканчивается 21 декабря; офлайн в Индии.", links:[{l:"Источник",u:"https://www.hackathonradar.com/discover/with-travel-support"}]},
+  {title:"Overclock", dates:"05.11.2026–30.01.2027", deadline:"—", deadlineSort:"2027-01-30", format:"Офлайн", category:"Другое", audience:"Команда", status:"ongoing", prize:"$900 + поддержка путешествий", prizeSort:900, location:"Нави-Мумбаи, Индия", note:"Из утреннего отчёта; офлайн в Индии.", links:[{l:"Источник",u:"https://www.hackathonradar.com/discover/with-travel-support"}]},
+  {title:"K Hacks 4.0", dates:"26.10.2026–18.12.2026", deadline:"—", deadlineSort:"2026-12-18", format:"Онлайн", category:"Другое", audience:"Команда", status:"ongoing", prize:"$7 000 + поддержка путешествий", prizeSort:7000, location:"Онлайн", note:"Заканчивается завтра, 18 декабря.", links:[{l:"Источник",u:"https://www.hackathonradar.com/discover/with-travel-support"}]},
+  {title:"SMU 13th Lee Kuan Yew Global Business Plan Competition", dates:"18.11.2026–31.03.2027", deadline:"31.03.2027", deadlineSort:"2027-03-31", format:"Онлайн", category:"Бизнес", audience:"Команда", status:"ongoing", prize:"2 500 000 SGD + инвестиции", prizeSort:0, location:"Онлайн (Сингапур)", note:"Это бизнес-план-конкурс, а не вайбкодинг-хакатон; условия для РФ разрешены.", links:[{l:"Сайт",u:"https://hackathonhub.eu/events/smu-13th-lee-kuan-yew-global-business-plan-competition-lkygbpc-2026"}]},
+  {title:"Tech Hub Africa Hackathon 2026 Challenge", dates:"10.09.2026–18.12.2026", deadline:"—", deadlineSort:"2026-12-18", format:"Онлайн", category:"Другое", audience:"Команда", status:"ongoing", prize:"$1 000", prizeSort:1000, location:"Онлайн", note:"Заканчивается 18 декабря.", links:[{l:"Сайт",u:"https://hackathonhub.eu/events/tech-hub-africa-hackathon-2026-challenge-2026"}]},
+  {title:"All-Ukrainian Engineering Hackathon SmaRTF 5.0", dates:"30.10.2026–30.01.2027", deadline:"—", deadlineSort:"2027-01-30", format:"Онлайн", category:"Другое", audience:"Команда", status:"ongoing", prize:"$2 000 + менторство", prizeSort:2000, location:"Онлайн", note:"Инженерия/военная электроника; из утреннего отчёта.", links:[{l:"Сайт",u:"https://hackathonhub.eu/events/all-ukrainian-engineering-hackathon-smartf-smart-military-electronics-5-0-kyiv-2026"}]},
+  {title:"Engineering Microbial Consortia Challenge", dates:"04.12.2026–04.02.2030", deadline:"—", deadlineSort:"2030-02-04", format:"Не указан", category:"Наука", audience:"Команда", status:"ongoing", prize:"4 300 000 €", prizeSort:0, location:"Лейпциг, Германия", note:"Микробиология; не профиль команды.", links:[{l:"Сайт",u:"https://hackathonhub.eu/events/engineering-microbial-consortia-challenge-leipzig-2026"}]},
+  {title:"AI & Robotics Hackathon @ Bangkok 2026", dates:"14–18.12.2026", deadline:"рег. прошла 30.11.2026", deadlineSort:"2026-12-14", format:"Офлайн", category:"AI / Роботы", audience:"Команда", status:"ongoing", prize:"150 000 THB + визит в MIT Media Lab", prizeSort:0, location:"Бангкок, Таиланд", note:"Идёт до 18 декабря; регистрация уже закрыта.", links:[{l:"Сайт",u:"https://www.media.mit.edu/events/ai-robotics-hackathon-bangkok-2026/"}]},
+  {title:"NextGen Hackathon · Nice 2026", dates:"16–18.12.2026", deadline:"—", deadlineSort:"2026-12-16", format:"Офлайн", category:"Другое", audience:"Команда", status:"ongoing", prize:"10 000 €", prizeSort:0, location:"Ницца, Франция", note:"Заканчивается 18 декабря.", links:[{l:"Сайт",u:"https://hackathonhub.eu/events/nextgen-hackathon-nice-2026"}]},
+  {title:"Hack the Future · Robotics & Physical AI · Turin", dates:"19.12.2026", deadline:"—", deadlineSort:"2026-12-19", format:"Офлайн", category:"AI / Роботы", audience:"Команда", status:"ongoing", prize:"500 €", prizeSort:500, location:"Турин, Италия", note:"Однодневный офлайн-хакатон.", links:[{l:"Сайт",u:"https://hackathonhub.eu/events/hack-the-future-robotics-physical-ai-hackathon-torino-turin-2026"}]},
+  {title:"Örebro Tech Challenge", dates:"03–04.01.2027", deadline:"—", deadlineSort:"2027-01-03", format:"Офлайн", category:"Другое", audience:"Команда", status:"ongoing", prize:"Доступ к Berget AI и др.", prizeSort:0, location:"Эребру, Швеция", note:"Из утреннего отчёта; бесплатно, но офлайн в Швеции.", links:[{l:"Сайт",u:"https://hackathonhub.eu/events/orebro-tech-challenge-orebro-2027"}]},
+
+  // ===== ЗАКРЫТО / ПРОШЛО =====
+  {title:"AI-хакатон по переносимости ML-моделей", dates:"16.12.2026–30.01.2027", deadline:"рег. закрыта 16.12.2026", deadlineSort:"2026-12-16", format:"Гибрид", category:"AI / ML", audience:"Студенты и магистранты", status:"closed", prize:"Подарки и сертификаты", prizeSort:0, location:"Онлайн + Москва", note:"Сколтех × Сбер, модели распознавания запахов; регистрация уже закрылась.", links:[{l:"Codenrock",u:"https://codenrock.com/contests/ai-khakaton-po-perenosimosti-ml-modeley"}]},
+  {title:"PostCode Challenge 2.0", dates:"24.11–08.12.2026", deadline:"рег. закрыта 23.11.2026", deadlineSort:"2026-11-23", format:"Гибрид", category:"AI / Код", audience:"Студенты 1–2 курса", status:"closed", prize:"1 800 000 ₽", prizeSort:1800000, location:"Онлайн + Иннополис", note:"Почтатех × Иннополис; финал 08.12.2026.", links:[{l:"Сайт",u:"https://postcodechallenge.innopolis.university/"}]},
+  {title:"Альфа-Будущее Хакатон", dates:"финал ноябрь–декабрь 2026", deadline:"закрыта", deadlineSort:"2026-11-01", format:"Гибрид", category:"AI / ML", audience:"Студенты и выпускники IT", status:"closed", prize:"Призы и стажировки", prizeSort:0, location:"Москва/онлайн", note:"Сезон 2026 завершён; ждать новый сезон.", links:[{l:"Сайт",u:"https://alfabank.ru/alfafuture/event/hack/"}]},
+  {title:"Хакатон ЛЦТ 2026", dates:"сезон 2026", deadline:"рег. закрыта 14.09.2026", deadlineSort:"2026-09-14", format:"Гибрид", category:"Россия / Код", audience:"Команда 2–5", status:"closed", prize:"40 000 000 ₽", prizeSort:40000000, location:"Москва", note:"Регистрация 2026 закрыта; 20 задач от города и бизнеса.", links:[{l:"i.moscow/lct",u:"https://i.moscow/lct"}]},
+  {title:"Хакатон Московского транспорта 2026", dates:"финал 04.10.2026", deadline:"закрыта", deadlineSort:"2026-10-04", format:"Гибрид", category:"Россия / Код", audience:"Команда 3–5", status:"closed", prize:"4 000 000 ₽", prizeSort:4000000, location:"Москва", note:"Более 1000 участников из 72 регионов; ждать 2027.", links:[{l:"i.moscow",u:"https://i.moscow/events"}]},
+  {title:"Ночь кода (Мос.Хаб)", dates:"07–08.11.2026", deadline:"закрыта", deadlineSort:"2026-11-07", format:"Офлайн", category:"Россия / Код", audience:"IT-специалисты до 35 лет, студенты", status:"closed", prize:"Мерч и стажировка в Правительстве Москвы", prizeSort:0, location:"Москва, МосХаб.Сколково", note:"Ночной хакатон ДИТ Москвы, команды 3–5 человек; первый прошёл 7–8 ноября.", links:[{l:"mos.ru",u:"https://hub-sk.mos.ru/ru/events/noch-koda"}]},
+  {title:"ИИкузница (Softline)", dates:"2026", deadline:"закрыта 15.11.2026", deadlineSort:"2026-11-15", format:"Онлайн", category:"AI / Код", audience:"Команды", status:"closed", prize:"1 000 000 ₽", prizeSort:1000000, location:"Онлайн", note:"Завершена: 40 команд-финалистов, итоги 15.12.2026.", links:[{l:"Итоги",u:"https://ict-online.ru/news/GK-Softline-podvela-itogi-IIkuznitsy-40-komand-finalistov-i-novyye-vozmozhnosti-dlya-vnedreniya-II-v-rossiiskom-biznese-337207"}]},
+  {title:"Осенний Avito ML Cup", dates:"до 08.12.2026", deadline:"закрыта", deadlineSort:"2026-12-08", format:"Онлайн", category:"AI / ML", audience:"Команда", status:"closed", prize:"1 500 000 ₽", prizeSort:1500000, location:"Онлайн", note:"Ранжирование ленты рекомендаций; завершён 8 декабря.", links:[{l:"hacklist.ru",u:"https://hacklist.ru/"}]},
+  {title:"Хакатон ЮKassa по MCP", dates:"05.12.2026", deadline:"закрыта", deadlineSort:"2026-12-05", format:"Онлайн", category:"AI / Код", audience:"Команда", status:"closed", prize:"2 000 000 ₽", prizeSort:2000000, location:"Онлайн", note:"Агентные решения для бизнеса; прошёл 5 декабря.", links:[{l:"hacklist.ru",u:"https://hacklist.ru/"}]},
+  {title:"Студенческий хакатон MAX (сезон 2026)", dates:"29.10.2026", deadline:"сезон завершён", deadlineSort:"2026-10-29", format:"Гибрид", category:"Россия / Код", audience:"Студенты", status:"closed", prize:"5 000 000 ₽", prizeSort:5000000, location:"Казань", note:"Организаторы: MAX, Минобрнауки, VK Education, РТУ МИРЭА; ждать новый сезон.", links:[{l:"hacklist.ru",u:"https://hacklist.ru/"}]},
+  {title:"Студенческий чемпионат «Кибербезопасность в финансах 365»", dates:"03.12.2026", deadline:"рег. до 03.12.2026", deadlineSort:"2026-12-03", format:"Офлайн/онлайн", category:"CTF", audience:"Студенты 18–25", status:"closed", prize:"1 500 000 ₽", prizeSort:1500000, location:"Екатеринбург", note:"Чемпионат Банка России; регистрация закрыта.", links:[{l:"hacklist.ru",u:"https://hacklist.ru/"}]},
+  {title:"Геймтон DatsEscape от DatsTeam", dates:"11–12.12.2026", deadline:"закрыта", deadlineSort:"2026-12-11", format:"Онлайн", category:"Геймдев", audience:"Команда", status:"closed", prize:"PS5, наушники, Kindle и др.", prizeSort:0, location:"Онлайн", note:"Прошёл 11–12 декабря.", links:[{l:"hacklist.ru",u:"https://hacklist.ru/"}]},
+  {title:"KEEP-ALIVE: соревнование по поддержке сервисов", dates:"12.12.2026", deadline:"закрыта", deadlineSort:"2026-12-12", format:"Гибрид", category:"DevOps / Код", audience:"Опытные команды", status:"closed", prize:"300 000 ₽", prizeSort:300000, location:"Онлайн + Екатеринбург, Новосибирск, Ижевск", note:"Прошло 12 декабря.", links:[{l:"hacklist.ru",u:"https://hacklist.ru/"}]},
+  {title:"BR41N.IO Designers' Hackathon 2027", dates:"24–25.04.2027 (онлайн или офлайн)", deadline:"до 24.04.2027", deadlineSort:"2027-04-24", format:"Гибрид", category:"AI / Нейротех", audience:"Все, команды 3–8", status:"open", prize:"$1 000 / $600 / $400 в каждой категории", prizeSort:1000, location:"Онлайн (Zoom/Discord) или офлайн-площадки", note:"Хакатон по нейроинтерфейсам (BCI) в рамках бесплатной BCI & Neurotech Spring School (19–28 апреля). 24 часа хакинга, треки: gaming, data analysis, programming & arts. Для data analysis железо не нужно.", links:[{l:"Сайт",u:"https://www.gtec.at/hackathon/2027-spring-school/"}]},
+  {title:"P49 Hackathon 2027", dates:"Июнь 2027, Венеция (3 дня)", deadline:"открыта (даты не объявлены)", deadlineSort:"2027-06-01", format:"Офлайн", category:"AI / Код", audience:"Команда / стартап", status:"open", prize:"$325 000 + $25 000 Ethics Prize", prizeSort:325000, location:"Венеция, Италия", note:"60 команд, 6 категорий: Robotics, Agentic AI, Generative AI, Industrial AI, AI Ethics, Solo Challenge. 72 часа на прототип; победители получают $50 000 на категорию и доступ к P49 Venture Admission Framework.", links:[{l:"Сайт",u:"https://p49.ai/en/hackathon-2027"}]},
+  {title:"AI Agents Hackathon 2027 · Hamburg", dates:"20–21.01.2027", deadline:"открыта (Eventbrite)", deadlineSort:"2027-01-20", format:"Офлайн", category:"AI / Логистика", audience:"Профессионалы: PM, разработчики, AI/логистика", status:"open", prize:"Призовой фонд не указан", prizeSort:0, location:"Гамбург, Германия", note:"Хакатон cargonerds для freight forwarding и commerce: команды строят AI-агентов для логистики и защищают прототипы. Язык — английский.", links:[{l:"Регистрация",u:"https://www.eventbrite.de/e/ai-agents-hackathon-2027-tickets-1987490057263"},{l:"Hackathon Hub",u:"https://hackathonhub.eu/events/ai-agents-hackathon-2027-hamburg-2027"}]},
+  {title:"Applied AI Hackathon · Paris (Mistral)", dates:"16.01.2027", deadline:"24.12.2026", deadlineSort:"2026-12-24", format:"Офлайн", category:"AI / Код", audience:"Студенты M1/M2 и недавние выпускники", status:"open", prize:"Без денежных призов; интервью на стажировку", prizeSort:0, location:"Париж, Франция", note:"Однодневный хакатон Mistral Proof of Value: ~50 отобранных разработчиков решают клиентский кейс и делают live-demo. Лучшие получают интервью на стажировку Applied AI.", links:[{l:"Регистрация",u:"https://luma.com/mistral-jqs5"},{l:"Hackathon Hub",u:"https://hackathonhub.eu/events/applied-ai-hackathon-paris-2027"}]},
+  {title:"Voice Agent Hackathon · Edinburgh (Rasa)", dates:"21.01.2027", deadline:"открыта", deadlineSort:"2027-01-21", format:"Офлайн", category:"AI / Код", audience:"Conversation designers, CX, разработчики", status:"open", prize:"Призы (сумма не указана)", prizeSort:0, location:"Эдинбург, Великобритания", note:"За один вечер нужно собрать голосового агента с нуля и протестировать на симулированных звонящих. Ноутбуки и еда — на площадке, демо перед жюри.", links:[{l:"Регистрация",u:"https://luma.com/rasa-vj9w"},{l:"Hackathon Hub",u:"https://hackathonhub.eu/events/voice-agent-hackathon-edinburgh-2027"}]},
+  {title:"Open-Source AI Hackathon 2026–2027 (AIIC, Тринидад и Тобаго)", dates:"07.12.2026–09.01.2027", deadline:"18.12.2026, 18:00 AST", deadlineSort:"2026-12-18", format:"Гибрид", category:"AI / Open Source", audience:"Команды 3–5, 18+", status:"open", prize:"TT$51 000", prizeSort:51000, location:"Онлайн + Порт-оф-Спейн / Сент-Огастин, Тринидад и Тобаго", note:"25-дневное онлайн-строительство open-source AI-прототипа: треки accessibility, agriculture, climate resilience. Нужны GitHub-репозиторий, README, техническая записка и демо до 3 минут; финал 9 января.", links:[{l:"Сайт",u:"https://aiicentre.com/hackathon/"},{l:"Регистрация",u:"https://aiicentre.com/hackathon_pwa/?install=1"}]},
+  {title:"Hackbridge × neXus AI Hackathon", dates:"23–24.01.2027", deadline:"открыта", deadlineSort:"2027-01-23", format:"Офлайн", category:"AI / Код", audience:"Команда 2–4", status:"open", prize:"Призовой фонд не указан", prizeSort:0, location:"Кембридж, Великобритания", note:"Двухдневный AI-хакатон Hackbridge × neXus: треки World Model AI, AI for Science, AI × Business и Personal Agent; демо перед tech-компаниями, AI-лабораториями и инвесторами.", links:[{l:"Hackathon Hub",u:"https://hackathonhub.eu/events/hackbridge-nexus-ai-hackathon-cambridge-2027"}]},
+  {title:"V Международный Хакатон «Химия и физика полимеров»", dates:"26–28.01.2027", deadline:"закрыта", deadlineSort:"2026-11-30", format:"Офлайн", category:"Наука", audience:"Студенты выпускных курсов", status:"closed", prize:"1 000 000 ₽", prizeSort:1000000, location:"Москва, ВДНХ ЭКСПО", note:"Не профиль команды: химия и физика полимеров.", links:[{l:"Сайт",u:"http://khakaton.polyprofi.ru/"}]}
+];
+
+// Доп. поля для понятной таблицы: язык, стоимость, команда, покрытие расходов, детали приза
+const EXTRA = [
+  [/^Speed Demon/, {lang:"EN", cost:"Бесплатно", team:"1–4", travel:"Нет", prizeNote:"выплаты РФ в рублях на карту или криптой"}],
+  [/^Hack-Nation/, {lang:"EN", cost:"Бесплатно", team:"1–4", travel:"Офлайн-хабы — за свой счёт", prizeNote:"$30 000, менторство, API-кредиты"}],
+  [/^Hackathon CodeGryphon/, {lang:"RU", cost:"Бесплатно", team:"Команда", travel:"Нет", prizeNote:"приз в рублях"}],
+  [/^SECUR AIHACK/, {lang:"RU", cost:"Бесплатно", team:"Команда", travel:"Перелёт и отель за свой счёт", prizeNote:"призовой фонд уточняется; менторы"}],
+  [/^RoboScience/, {lang:"RU", cost:"Бесплатно", team:"до 5", travel:"Офлайн в Москве — своим ходом", prizeNote:"проектные треки; 14–30 лет, студенты"}],
+  [/^AI4Life/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Нет", prizeNote:"токены, compute-кредиты Vecura, сертификаты"}],
+  [/^PICO Space/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Нет", prizeNote:"$50 000 + frontier AI credits; Android/Kotlin, Unity/C#"}],
+  [/^START Hack/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Дорога за свой счёт", prizeNote:"10 000 CHF"}],
+  [/^DeveloperWeek/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Офлайн-часть за свой счёт", prizeNote:"$11 000; онлайн-этап на Devpost"}],
+  [/^Varwin/, {lang:"RU", cost:"Бесплатно", team:"Команда", travel:"Гибрид — уточнить", prizeNote:"призы; 3D/AR/VR"}],
+  [/^ESA XR/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Уточнить", prizeNote:"уточнить"}],
+  [/^TalentNorth/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Уточнить", prizeNote:"уточнить"}],
+  [/^Odoo x JG/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Нет", prizeNote:"призы и трудоустройство"}],
+  [/^Quantumard/, {lang:"EN", cost:"Бесплатно", team:"Студенты", travel:"Нет", prizeNote:"₹5 Lakh+, фаза 1 — только идея"}],
+  [/^Олимпиада по программированию/, {lang:"RU", cost:"Бесплатно", team:"Индивидуально", travel:"Проезд и проживание финалистам — за счёт 1С", prizeNote:"150 000 ₽ победителю + 100 000 ₽ призёру; до 1 000 000 ₽ в индустриальном треке"}],
+  [/^Конкурс по «1С:Бухгалтерии/, {lang:"RU", cost:"Бесплатно", team:"Индивидуально", travel:"Проезд и проживание финалистам — за счёт 1С", prizeNote:"30 000–250 000 ₽; сертификат «1С:Профессионал»"}],
+  [/^Студенческий конкурс 1С:ИТС/, {lang:"RU", cost:"Бесплатно", team:"Индивидуально", travel:"Нет", prizeNote:"сертификаты и призы; доступ к 1С:ИТС"}],
+  [/^1C AI Startup/, {lang:"RU", cost:"Бесплатно", team:"Продукт / стартап", travel:"Нет", prizeNote:"грант до 10 млн ₽, пилоты, инвестиции"}],
+  [/^Снежный Гик-батл/, {lang:"RU", cost:"Бесплатно", team:"Индивидуально", travel:"Нет", prizeNote:"призы от Сбера; спортивное программирование"}],
+  [/^CodeRun/, {lang:"RU", cost:"Бесплатно", team:"Индивидуально", travel:"Нет", prizeNote:"мерч, разбор резюме для топ-100"}],
+  [/^QUESTCON/, {lang:"EN", cost:"Бесплатно", team:"1–5", travel:"Нет", prizeNote:"CTF, призы уточнить"}],
+  [/^CyberSlayer/, {lang:"EN", cost:"Бесплатно", team:"Соло или 1–3", travel:"Нет", prizeNote:"45 000 INR + сертификаты"}],
+  [/^XPLOITX/, {lang:"EN", cost:"Бесплатно", team:"1–4", travel:"Межд. онлайн — бесплатно", prizeNote:"международный трек бесплатный"}],
+  [/^Microsoft x WiCyS/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Нет", prizeNote:"уточнить"}],
+  [/^JordanSec/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Нет", prizeNote:"уточнить"}],
+  [/^Rawstrix/, {lang:"EN", cost:"Бесплатно", team:"Соло или 1–4", travel:"Нет", prizeNote:"бесплатно"}],
+  [/^UofTCTF/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Нет", prizeNote:"уточнить"}],
+  [/^BearcatCTF/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Нет", prizeNote:"уточнить"}],
+  [/^Magnet Virtual/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Нет", prizeNote:"бесплатно"}],
+  [/^New Year CSF/, {lang:"RU", cost:"Бесплатно", team:"Команда", travel:"Офлайн в Воронеже — своим ходом", prizeNote:"уточнить"}],
+  [/^Hong Kong Techathon/, {lang:"EN / 中文", cost:"Бесплатно", team:"2–6", travel:"Перелёт не оплачивается", prizeNote:"призы + до HK$100 000 seed; только вузы-партнёры"}],
+  [/^Huawei ICT/, {lang:"EN / 中文", cost:"Бесплатно", team:"Команда студентов", travel:"Глобальный финал в Шэньчжэне — уточнить", prizeNote:"призы и стажировки; через Huawei ICT Academy"}],
+  [/^Shenzhen International FinTech/, {lang:"EN", cost:"Бесплатно", team:"Команда студентов", travel:"Перелёт и отель финалистам — за счёт организаторов", prizeNote:"RMB 250 000; студенты вузов вне Китая"}],
+  [/^AdventureX/, {lang:"EN / 中文", cost:"Бесплатно", team:"Команда", travel:"Компенсация перелёта/поезда", prizeNote:"призовой фонд уточнить"}],
+  [/^HackMIT China/, {lang:"EN", cost:"Платно", team:"Школьники 7–12", travel:"Перелёт не покрывается", prizeNote:"36-часовой хакатон; не для взрослых"}],
+  [/^ICOA 2027/, {lang:"EN", cost:"Бесплатно", team:"Школьники (сборные)", travel:"Виза-фри Хайнань, дорога за свой счёт", prizeNote:"медали + AI-хакатон; только школьники"}],
+  [/^Цифровой прорыв/, {lang:"RU", cost:"Бесплатно", team:"Команда", travel:"Уточнить", prizeNote:"кейсы партнёров; 14–35 лет"}],
+  [/^Студенческий хакатон MAX \(новый/, {lang:"RU", cost:"Бесплатно", team:"Команда студентов", travel:"Уточнить", prizeNote:"5 000 000 ₽; чат-боты и мини-приложения"}],
+  [/^Хакатон ЛЦТ 2027/, {lang:"RU", cost:"Бесплатно", team:"2–5", travel:"Уточнить", prizeNote:"40 000 000 ₽, 20 задач от города и бизнеса"}],
+  [/^Хакатон Московского транспорта 2027/, {lang:"RU", cost:"Бесплатно", team:"3–5", travel:"Уточнить", prizeNote:"4 000 000 ₽"}],
+  [/^YADRO/, {lang:"RU", cost:"Бесплатно", team:"Команда", travel:"Уточнить", prizeNote:"RISC-V микропроцессоры"}],
+  [/^Альфа-Будущее Хакатон \(новый/, {lang:"RU", cost:"Бесплатно", team:"Команда студентов", travel:"Уточнить", prizeNote:"призы и стажировки; ИИ/ML/Data Science"}],
+  [/^2026 Hackathon — The New Democratic/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Оплата проезда", prizeNote:"даты не объявлены"}],
+  [/^BeachHack/, {lang:"EN", cost:"Уточнить", team:"Команда", travel:"Поддержка путешествий", prizeNote:"$11 000"}],
+  [/^Hack Uttar Pradesh/, {lang:"EN", cost:"Уточнить", team:"Команда", travel:"Поддержка путешествий", prizeNote:"$5 000"}],
+  [/^HackCrypt/, {lang:"EN", cost:"Уточнить", team:"Команда", travel:"Поддержка путешествий", prizeNote:"$1 000"}],
+  [/^Overclock/, {lang:"EN", cost:"Уточнить", team:"Команда", travel:"Поддержка путешествий", prizeNote:"$900"}],
+  [/^K Hacks/, {lang:"EN", cost:"Уточнить", team:"Команда", travel:"Поддержка путешествий", prizeNote:"$7 000; заканчивается 18.12"}],
+  [/^SMU 13th/, {lang:"EN", cost:"Уточнить", team:"Команда", travel:"Нет (онлайн)", prizeNote:"2 500 000 SGD + инвестиции; бизнес-план-конкурс"}],
+  [/^Tech Hub Africa/, {lang:"EN", cost:"Уточнить", team:"Команда", travel:"Нет (онлайн)", prizeNote:"$1 000"}],
+  [/^All-Ukrainian/, {lang:"EN / UA", cost:"Уточнить", team:"Команда", travel:"Нет (онлайн)", prizeNote:"$2 000 + менторство"}],
+  [/^Engineering Microbial/, {lang:"EN", cost:"Уточнить", team:"Команда", travel:"Лейпциг — уточнить", prizeNote:"4 300 000 €; микробиология"}],
+  [/^AI & Robotics Hackathon/, {lang:"EN", cost:"Уточнить", team:"Команда", travel:"Визит в MIT Media Lab", prizeNote:"150 000 THB; регистрация закрыта"}],
+  [/^NextGen Hackathon/, {lang:"EN", cost:"Уточнить", team:"Команда", travel:"Ницца — своим ходом", prizeNote:"10 000 €"}],
+  [/^Hack the Future/, {lang:"EN", cost:"Уточнить", team:"Команда", travel:"Турин — своим ходом", prizeNote:"500 €"}],
+  [/^Örebro/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Эребру — своим ходом", prizeNote:"доступ к Berget AI"}],
+  [/^AI-хакатон по переносимости/, {lang:"RU", cost:"Бесплатно", team:"Команда студентов", travel:"Очная защита в Москве — своим ходом", prizeNote:"подарки и сертификаты; регистрация закрыта"}],
+  [/^PostCode Challenge/, {lang:"RU", cost:"Бесплатно", team:"2–5", travel:"Очный финал в Иннополисе — уточнить", prizeNote:"1 800 000 ₽; студенты 1–2 курса"}],
+  [/^Альфа-Будущее Хакатон$/, {lang:"RU", cost:"Бесплатно", team:"Команда студентов", travel:"Уточнить", prizeNote:"призы и стажировки; сезон 2026 завершён"}],
+  [/^Хакатон ЛЦТ 2026/, {lang:"RU", cost:"Бесплатно", team:"2–5", travel:"Москва — своим ходом", prizeNote:"40 000 000 ₽, 20 задач"}],
+  [/^Хакатон Московского транспорта 2026/, {lang:"RU", cost:"Бесплатно", team:"3–5", travel:"Москва — своим ходом", prizeNote:"4 000 000 ₽; финал 04.10.2026"}],
+  [/^Ночь кода/, {lang:"RU", cost:"Бесплатно", team:"3–5", travel:"Москва — своим ходом", prizeNote:"мерч и стажировка в Правительстве Москвы; 18–35 лет"}],
+  [/^ИИкузница/, {lang:"RU", cost:"Бесплатно", team:"Команда", travel:"Нет (онлайн)", prizeNote:"1 000 000 ₽; завершена"}],
+  [/^Осенний Avito/, {lang:"RU", cost:"Бесплатно", team:"Команда", travel:"Нет (онлайн)", prizeNote:"1 500 000 ₽; завершён 08.12"}],
+  [/^Хакатон ЮKassa/, {lang:"RU", cost:"Бесплатно", team:"Команда", travel:"Нет (онлайн)", prizeNote:"2 000 000 ₽; прошёл 05.12"}],
+  [/^Студенческий хакатон MAX \(сезон/, {lang:"RU", cost:"Бесплатно", team:"Команда студентов", travel:"Казань — уточнить", prizeNote:"5 000 000 ₽; сезон 2026 завершён"}],
+  [/^Студенческий чемпионат/, {lang:"RU", cost:"Бесплатно", team:"Команда студентов", travel:"Екатеринбург — уточнить", prizeNote:"1 500 000 ₽; 18–25 лет; регистрация закрыта"}],
+  [/^Геймтон DatsEscape/, {lang:"RU", cost:"Бесплатно", team:"Команда", travel:"Нет (онлайн)", prizeNote:"PS5, наушники, Kindle и др."}],
+  [/^KEEP-ALIVE/, {lang:"RU", cost:"Бесплатно", team:"Команда", travel:"Онлайн + офлайн-площадки", prizeNote:"300 000 ₽; прошло 12.12"}],
+  [/^V Международный Хакатон/, {lang:"RU", cost:"Бесплатно", team:"Команда студентов", travel:"Москва — своим ходом", prizeNote:"1 000 000 ₽; химия полимеров"}]
+];
+
+// remove exact duplicates by title + enrich
+const seen = new Set();
+const ROWS = DATA.filter(e => { if(seen.has(e.title)) return false; seen.add(e.title); return true; });
+ROWS.forEach(e=>{
+  const found = EXTRA.find(([re])=>re.test(e.title));
+  Object.assign(e, {lang:"—", cost:"—", team:"—", travel:"—", prizeNote:""}, found ? found[1] : {});
+});
+
+
+
+
+// ===== УТОЧНЁННЫЕ ДАННЫЕ (17.12.2026) =====
+const PATCH = [
+  [/^BR41N\.IO/, {lang:"EN", cost:"Бесплатно", team:"3–8", travel:"Онлайн — бесплатно; офлайн-площадки — своим ходом", prizeNote:"$1 000 / $600 / $400 в каждой категории: gaming, data analysis, programming & arts"}],
+  [/^P49 Hackathon/, {lang:"EN", cost:"Бесплатная заявка", team:"60 команд", travel:"Венеция — своим ходом", prizeNote:"$50 000 на категорию + $25 000 Ethics Prize; опция 10% equity при оценке $500K"}],
+  [/^AI Agents Hackathon 2027 · Hamburg/, {lang:"EN", cost:"Бесплатно", team:"Команда", travel:"Гамбург — своим ходом", prizeNote:"призы не опубликованы"}],
+  [/^Applied AI Hackathon · Paris/, {lang:"EN", cost:"Бесплатно", team:"Индивидуально (~50 отобранных)", travel:"Париж — своим ходом", prizeNote:"интервью на стажировку Applied AI"}],
+  [/^Voice Agent Hackathon · Edinburgh/, {lang:"EN", cost:"Бесплатно", team:"Команда/индивидуально", travel:"Эдинбург — своим ходом", prizeNote:"призы от Rasa (сумма не указана)"}],
+  [/^Open-Source AI Hackathon 2026/, {lang:"EN", cost:"Бесплатно", team:"3–5", travel:"Онлайн-этап; финал в Сент-Огастине — своим ходом", prizeNote:"TT$51 000, три призовых места"}],
+  [/^Hackbridge × neXus/, {lang:"EN", cost:"Бесплатно", team:"2–4", travel:"Кембридж — своим ходом", prizeNote:"призовой фонд не указан"}],
+  [/^Hack-Nation Global AI/, {deadline:"27.02.2027 (до старта)", prizeNote:"$30 000, менторство, партнёрские API-кредиты; заявка бесплатная", travel:"Офлайн-хабы — за свой счёт"}],
+  [/^SECUR AIHACK 2027/, {deadline:"31.12.2026, 12:00", deadlineSort:"2026-12-31", prize:"Призовой фонд не указан", prizeSort:0, prizeNote:"менторы, жюри, нетворкинг и офферы участникам", team:"Команда", travel:"Перелёт и проживание за свой счёт", note:"Форум-хакатон по ИИ и кибербезопасности в Falcon Club (Минск), 1110 мест, участие бесплатное с верификацией. Кейс «агент в контуре», менторство экспертов, защита перед жюри. Регистрация до 31.12.2026 12:00."}],
+  [/^RoboScience/, {prize:"Призовой фонд не указан", prizeNote:"проектные треки, лиги FIRA и демо-лиги; команда до 5", note:"Международные робототехнические соревнования и хакатон-треки. Организаторы: МФТИ, Центральный университет, ЦИИР. Место: кампус «Центральный телеграф», Тверская 7. Стек: Linux, ROS 2, Python, симулятор Darwin.", travel:"Офлайн в Москве — своим ходом", team:"до 5"}],
+  [/^AI4Life/, {deadline:"27.12.2026", deadlineSort:"2026-12-27", team:"до 4", travel:"Победителям — конференция AI4Life в Сингапуре (февраль 2027), перелёт и проживание за счёт организаторов", prize:"Денежные призы + токен-аллокации", prizeSort:0, prizeNote:"денежные призы, токены, дополнительные compute-кредиты Vecura, сертификаты; выступление на AI4Life Conference в Сингапуре", note:"Онлайн-хакатон по AI-дизайну лекарств (оптимизация скаффолдов для KRAS). Команды до 4, 48-часовой спринт на Vecura; отбор по письменному плану. Дедлайн заявок — 27.12.2026."}],
+  [/^Varwin/, {prize:"Ценные призы от организаторов и партнёров", prizeSort:0, prizeNote:"призы и подарки; 3D/AR/VR", travel:"Онлайн-этап; офлайн-финал — своим ходом"}],
+  [/^ESA XR/, {prize:"Призы ESA (суммы объявят в 2027)", prizeSort:0, prizeNote:"Grand Prize, Most Innovative, Best Integration, Best UX, Best Technical Achievement, Greatest Impact", cost:"Бесплатно", team:"до 6", travel:"Победителям — перелёт до ESA ESTEC (Нордвейк, Нидерланды) за счёт ESA", note:"Только граждане/резиденты стран ESA 18+ (РФ не входит). Онлайн-этап 1–31 марта, оценка 1–15 апреля, финал 28–30 апреля в ESTEC; команды до 6, Unreal Engine + ESA XR Plugin."}],
+  [/^TalentNorth/, {prize:"Призовой фонд не указан", prizeSort:0, prizeNote:"два вызова: привлечение талантов в Арктику и связанная экосистема", travel:"Офлайн только в кампусах Норвегии, Швеции и Финляндии — своим ходом", team:"Команда", note:"Для студентов и участников проекта TalentNorth (Норвегия, Швеция, Финляндия); гибрид из трёх кампусов: Nord University, Luleå University of Technology, University of Lapland."}],
+  [/^Quantumard/, {team:"Команда студентов", prizeNote:"₹5 Lakh+; фаза 1 — только идея, без прототипа"}],
+  [/^QUESTCON/, {prize:"₹15 000: 7 000 / 5 000 / 3 000", prizeSort:15000, prizeNote:"₹7 000 за 1 место, ₹5 000 за 2, ₹3 000 за 3; соло или команда 1–5", note:"24-часовой онлайн Jeopardy-CTF от OWASP Student Chapter, PCCoE (Пуна); 23–24 января 2027, 10:00 IST."}],
+  [/^XPLOITX/, {prize:"Призы и награды (сумма не опубликована)", prizeSort:0, prizeNote:"международный онлайн-трек бесплатный"}],
+  [/^Microsoft x WiCyS/, {prize:"Без денежных призов", prizeSort:0, prizeNote:"только для участниц WiCyS, 200 мест; beginner-friendly", note:"Виртуальный CTF от Microsoft и SANS для участниц WiCyS (early-career и переход из других сфер), 14 января 2027, 8:30–13:00 CST, Microsoft Teams. Заявки до 21.12.2026."}],
+  [/^JordanSec/, {prize:"Денежные призы и физические награды", prizeSort:0, prizeNote:"суммы не опубликованы; онлайн-квалификация 15–16 января 2027", note:"Онлайн-квалификация Jeopardy-CTF; команды любого размера."}],
+  [/^UofTCTF/, {prize:"Денежные призы в Open-дивизионе", prizeSort:0, prizeNote:"в 2026: $1337/$777/$512 + призы за райтапы; суммы 2027 не опубликованы", note:"Ежегодный jeopardy-CTF команды UofT; онлайн, 9–11 января 2027; команды любого размера."}],
+  [/^BearcatCTF/, {dates:"06.02.2027", deadlineSort:"2027-02-06", prize:"Призы только офлайн-участникам", prizeSort:0, prizeNote:"онлайн-участники без права на призы; офлайн — University of Cincinnati, США", note:"4-й ежегодный CTF от Cyber@UC; офлайн в 1819 Innovation Hub (Цинциннати) или онлайн; онлайн-участники не претендуют на призы.", travel:"Офлайн в Цинциннати — своим ходом; онлайн без призов"}],
+  [/^New Year CSF CTF/, {dates:"20.12.2026, 10:00–18:00", team:"1–5", prize:"Призы, подарки, мерч", prizeSort:0, prizeNote:"новогодние угощения и тематические активности", note:"Очные новогодние соревнования по кибербезопасности в Воронеже (ВГУ), формат Attack-Defense, для школьников и студентов, команды 1–5."}],
+  [/^Huawei ICT/, {cost:"Бесплатно (через вуз)", team:"Команда студентов", travel:"Глобальный финал в Шэньчжэне; дорога и проживание — по регламенту Huawei", prize:"Награды и призы; глобальный финал в Шэньчжэне", prizeNote:"треки: Practice, Innovation, Teaching; финал — июнь 2027", note:"Студенческая ICT-олимпиада Huawei для участников Huawei ICT Academy; регистрация через вуз. Узнать в ЦУ и вузе Даши, есть ли ICT Academy."}],
+  [/^AdventureX/, {cost:"Бесплатно", team:"Команда (14–26 лет — ~700 мест, 26+ — ~100 мест)", travel:"Компенсация перелёта/поезда; проживание и питание — по данным 2026", prize:"Призовой фонд ¥1 000 000+", prizeNote:"в 2025 — ¥1 000 000+; субсидии участникам ¥600 000 в 2026", note:"Крупнейший независимый некоммерческий хакатон Китая (Ханчжоу, 2026: 22–26 июля). Около 800 участников, 150+ tech-компаний; следить за анонсом 2027."}],
+  [/^HackMIT China/, {deadline:"регистрация открыта (прайс на AISL Mall)", cost:"Платное участие", team:"Школьники 7–12 классы, 1–4", travel:"Перелёт не покрывается", prize:"Global Advancement Awards (8 команд)", prizeNote:"награды и покрытие участия для 8 команд; 36-часовой хакатон", note:"36-часовой хакатон в HKUST (Гуанчжоу), 26–28 марта 2027, для учеников 7–12 классов (12–18 лет), индивидуально или командами 2–4. Не для взрослой команды."}],
+  [/^Цифровой прорыв/, {travel:"Дистант + очный финал в Омске (гибрид)", prizeNote:"призовой фонд объявляется в новом сезоне"}],
+  [/^Студенческий хакатон MAX \(новый/, {travel:"Казань/онлайн — по условиям сезона"}],
+  [/^Хакатон ЛЦТ 2027/, {travel:"Москва — своим ходом", prizeNote:"40 000 000 ₽, 20 задач от города и бизнеса"}],
+  [/^Хакатон Московского транспорта 2027/, {travel:"Москва — своим ходом", prizeNote:"4 000 000 ₽; треки от города и бизнеса"}],
+  [/^YADRO/, {cost:"Бесплатно", prize:"Призовой фонд не опубликован", prizeNote:"RISC-V микропроцессоры; регистрация в 2027", travel:"Москва — своим ходом", team:"Команда (каждый подаёт заявку отдельно)"}],
+  [/^Альфа-Будущее Хакатон \(новый/, {travel:"Москва/онлайн — по условиям сезона"}],
+  [/^2026 Hackathon — The New Democratic/, {travel:"Оплата проезда", cost:"Бесплатно", prizeNote:"даты и место не объявлены", note:"Хакатон Совета Европы по новому демократическому пакту для Европы; на сайте указаны бесплатное участие и оплата проезда."}],
+  [/^BeachHack/, {cost:"Бесплатно"}],
+  [/^Hack Uttar Pradesh/, {cost:"Бесплатно"}],
+  [/^HackCrypt/, {cost:"Бесплатно"}],
+  [/^Overclock/, {cost:"Бесплатно"}],
+  [/^K Hacks/, {cost:"Бесплатно"}],
+  [/^SMU 13th/, {cost:"Бесплатно"}],
+  [/^Tech Hub Africa/, {cost:"Бесплатно"}],
+  [/^All-Ukrainian/, {cost:"Бесплатно"}],
+  [/^Engineering Microbial/, {cost:"Бесплатно", travel:"Лейпциг, Германия — своим ходом", prizeNote:"4 300 000 €; микробиология — не профиль команды"}],
+  [/^AI & Robotics Hackathon/, {cost:"Бесплатно", travel:"Визит в MIT Media Lab победителям; дорога в Бангкок за свой счёт"}],
+  [/^NextGen Hackathon/, {cost:"Бесплатно"}],
+  [/^Hack the Future/, {cost:"Бесплатно"}],
+  [/^PostCode Challenge/, {travel:"Очный финал в Иннополисе — своим ходом"}],
+  [/^Альфа-Будущее Хакатон$/, {travel:"Москва/онлайн — по условиям сезона"}],
+  [/^Студенческий хакатон MAX \(сезон/, {travel:"Казань — своим ходом"}],
+  [/^Студенческий чемпионат/, {travel:"Екатеринбург — своим ходом"}]
+];
+ROWS.forEach(e=>{ const f = PATCH.find(([re])=>re.test(e.title)); if(f) Object.assign(e, f[1]); });
+
+const STATUS = {
+  open:    {label:"Регистрация открыта", cls:"b-open",    order:0},
+  ongoing: {label:"Идёт сейчас",         cls:"b-ongoing", order:1},
+  watch:   {label:"Ждём анонс",          cls:"b-watch",   order:2},
+  closed:  {label:"Закрыто / прошло",    cls:"b-closed",  order:3}
+};
+
+// ===== ДОП. ДАННЫЕ: организатор, требования, длительность =====
+const INFO = [
+  [/^Speed Demon/, {o:"Speed Demon", rq:"Команда 1–4, работающий билд; ИИ-агенты разрешены", d:"4 дня"}],
+  [/^Hack-Nation Global AI/, {o:"Hack-Nation", rq:"Заявка на сайте, команда 1–4", d:"24 часа"}],
+  [/^Hackathon CodeGryphon/, {o:"CodeGryphon", rq:"Заявка на сайте, команда", d:"1 день"}],
+  [/^SECUR AIHACK/, {o:"Mersis Group × M.A.I.N", rq:"Регистрация на mersis.utlik.co, команда, верификация", d:"2 дня"}],
+  [/^RoboScience/, {o:"МФТИ, Центральный университет, ЦИИР", rq:"Заявка на coferos.org, регламент лиги, симулятор Darwin", d:"3 дня"}],
+  [/^AI4Life/, {o:"AI4Life", rq:"Письменный план, отбор, 48-часовой спринт на Vecura", d:"48 часов"}],
+  [/^PICO Space/, {o:"PICO", rq:"Заявка, команда; Android/Kotlin или Unity/C#", d:"до 01.02.2027"}],
+  [/^START Hack/, {o:"START Global", rq:"Заявка на сайте, команда", d:"3 дня"}],
+  [/^DeveloperWeek/, {o:"DevNetwork", rq:"Регистрация на Devpost", d:"18 дней"}],
+  [/^Varwin/, {o:"Varwin Education", rq:"Регистрация и задание на сайте до 20.09.2027", d:"сезон 2027"}],
+  [/^ESA XR/, {o:"European Space Agency (ESA)", rq:"Регистрация, GitHub, команда до 6, Unreal Engine + ESA XR Plugin", d:"31 день онлайн + 3 дня финал"}],
+  [/^TalentNorth/, {o:"Interreg Aurora (LTU, Nord, Lapland)", rq:"Регистрация через вузы-партнёры", d:"1 день"}],
+  [/^Odoo x JG/, {o:"Odoo × JG University", rq:"Регистрация, команда", d:"8 часов"}],
+  [/^Quantumard/, {o:"Quantumard", rq:"Идея на фазе 1, без прототипа", d:"до 10.01.2027"}],
+  [/^Олимпиада по программированию/, {o:"Фирма «1С»", rq:"Личный кабинет student.1c.ru; заочное задание — 72 часа на решение", d:"3,5 месяца"}],
+  [/^Конкурс по «1С:Бухгалтерии/, {o:"Фирма «1С»", rq:"Личный кабинет student.1c.ru; заочное задание — 72 часа", d:"3,5 месяца"}],
+  [/^Студенческий конкурс 1С:ИТС/, {o:"Фирма «1С»", rq:"Регистрация на student.its.1c.ru", d:"сезон 2026/2027"}],
+  [/^1C AI Startup/, {o:"Сколково × Группа 1С", rq:"Заявка на 1c-ai.sk.ru; продукт и права на код", d:"до 24.01.2027"}],
+  [/^Снежный Гик-батл/, {o:"Сбер × Phystech.Genesis", rq:"Регистрация на Codenrock", d:"до 30.12.2026"}],
+  [/^CodeRun/, {o:"Яндекс", rq:"Регистрация на Codenrock, соло", d:"12 дней"}],
+  [/^QUESTCON/, {o:"OWASP Student Chapter, PCCoE (Пуна)", rq:"Регистрация на CTF7, соло или 1–5", d:"24 часа"}],
+  [/^CyberSlayer/, {o:"Kasegaon Education Society", rq:"Регистрация на Unstop, соло или 1–3", d:"2 дня"}],
+  [/^XPLOITX/, {o:"Eventopia", rq:"Регистрация, команда 1–4", d:"2 дня"}],
+  [/^Microsoft x WiCyS/, {o:"Microsoft × SANS × WiCyS", rq:"Заявка для участниц WiCyS, 200 мест", d:"4,5 часа"}],
+  [/^JordanSec/, {o:"JordanSec", rq:"Регистрация на CTF-платформе, команда", d:"2 дня"}],
+  [/^Rawstrix/, {o:"Rawstrix", rq:"Регистрация на сайте, соло или 1–4", d:"2 дня"}],
+  [/^UofTCTF/, {o:"UofTCTF (Университет Торонто)", rq:"Аккаунт на play.uoftctf.org, команда любого размера", d:"3 дня"}],
+  [/^BearcatCTF/, {o:"Cyber@UC (Университет Цинциннати)", rq:"Регистрация, команда; офлайн для призов", d:"1 день"}],
+  [/^Magnet Virtual/, {o:"Magnet Forensics", rq:"Регистрация, команда", d:"1 день"}],
+  [/^New Year CSF CTF/, {o:"ВГУ (Воронеж)", rq:"Регистрация, команда 1–5", d:"8 часов"}],
+  [/^Hong Kong Techathon/, {o:"HKSTP × 15 университетов Гонконга", rq:"Питч-дек 10–20 страниц, команда 2–6", d:"3 дня финал"}],
+  [/^Huawei ICT/, {o:"Huawei", rq:"Через вуз / Huawei ICT Academy", d:"сезон 2026–2027"}],
+  [/^Shenzhen International FinTech/, {o:"FinTechathon (Шэньчжэнь)", rq:"Заявка командой, студенты вузов вне Китая", d:"финал ~3 дня"}],
+  [/^AdventureX/, {o:"AdventureX", rq:"Заявка, команда; ~700 мест 14–26 лет + ~100 старше 26", d:"5 дней"}],
+  [/^HackMIT China/, {o:"HackMIT × AISL", rq:"Регистрация на AISL Mall, школьники 7–12 классов, команда 1–4", d:"36 часов"}],
+  [/^ICOA 2027/, {o:"ICOA", rq:"Через аккредитованную национальную организацию", d:"7 дней"}],
+  [/^Цифровой прорыв/, {o:"Россия — страна возможностей", rq:"Заявка командой на rsv.ru", d:"неделя дистант + финал"}],
+  [/^Студенческий хакатон MAX/, {o:"MAX × Минобрнауки × VK Education", rq:"Заявка командой студентов", d:"сезон"}],
+  [/^Хакатон ЛЦТ/, {o:"Правительство Москвы / i.moscow", rq:"Заявка командой 2–5", d:"сезон"}],
+  [/^Хакатон Московского транспорта/, {o:"ДИТ Москвы", rq:"Заявка командой 3–5", d:"сезон"}],
+  [/^YADRO/, {o:"YADRO", rq:"Отдельная заявка каждого участника", d:"сезон 2027"}],
+  [/^Альфа-Будущее/, {o:"Альфа-Банк", rq:"Заявка командой студентов", d:"сезон"}],
+  [/^2026 Hackathon — The New Democratic/, {o:"Совет Европы", rq:"Заявка командой по правилам на сайте", d:"не объявлена"}],
+  [/^BeachHack|^Hack Uttar|^HackCrypt|^Overclock|^K Hacks/, {o:"Организатор не указан (HackathonRadar)", rq:"Заявка командой по правилам агрегатора", d:"по датам события"}],
+  [/^SMU 13th/, {o:"SMU (Сингапур)", rq:"Бизнес-план и команда", d:"сезон"}],
+  [/^Tech Hub Africa/, {o:"Tech Hub Africa", rq:"Заявка командой", d:"сезон"}],
+  [/^All-Ukrainian/, {o:"SmaRTF", rq:"Заявка командой", d:"сезон"}],
+  [/^Engineering Microbial/, {o:"Leipzig", rq:"Заявка командой", d:"до 2030"}],
+  [/^AI & Robotics Hackathon/, {o:"MIT Media Lab", rq:"Заявка командой (регистрация закрыта)", d:"5 дней"}],
+  [/^NextGen Hackathon/, {o:"NextGen", rq:"Заявка командой", d:"3 дня"}],
+  [/^Hack the Future/, {o:"Hack the Future", rq:"Заявка командой", d:"1 день"}],
+  [/^Örebro/, {o:"Örebro Tech Challenge", rq:"Заявка командой", d:"2 дня"}],
+  [/^AI-хакатон по переносимости/, {o:"Сколтех × Сбер", rq:"Заявка командой студентов, очная защита в Москве", d:"~1,5 месяца"}],
+  [/^PostCode Challenge/, {o:"Почтатех × Университет Иннополис", rq:"Заявка командой 2–5, студенты 1–2 курса", d:"2 недели"}],
+  [/^Хакатон ЛЦТ 2026/, {o:"Правительство Москвы / i.moscow", rq:"Заявка командой 2–5", d:"сезон 2026"}],
+  [/^Хакатон Московского транспорта 2026/, {o:"ДИТ Москвы", rq:"Заявка командой 3–5", d:"сезон 2026"}],
+  [/^Ночь кода/, {o:"ДИТ Москвы", rq:"Заявка командой 3–5", d:"ночь (2 дня)"}],
+  [/^ИИкузница/, {o:"Softline", rq:"Заявка командой", d:"сезон"}],
+  [/^Осенний Avito/, {o:"Avito", rq:"Заявка командой", d:"сезон"}],
+  [/^Хакатон ЮKassa/, {o:"ЮKassa", rq:"Заявка командой", d:"1 день"}],
+  [/^Студенческий чемпионат/, {o:"Банк России", rq:"Заявка командой студентов 18–25", d:"2 дня"}],
+  [/^Геймтон DatsEscape/, {o:"DatsTeam", rq:"Заявка командой", d:"2 дня"}],
+  [/^KEEP-ALIVE/, {o:"Организаторы KEEP-ALIVE", rq:"Заявка командой", d:"1 день"}],
+  [/^V Международный Хакатон/, {o:"Организаторы Полимерного хакатона", rq:"Заявка командой студентов выпускных курсов", d:"3 дня"}],
+  [/^BR41N\.IO/, {o:"g.tec medical engineering", rq:"Заявка на проектную команду; для data analysis железо не нужно", d:"24 часа"}],
+  [/^P49 Hackathon/, {o:"P49 Benefit Corporation", rq:"Заявка команды/стартапа; отбор 60 команд", d:"72 часа"}],
+  [/^AI Agents Hackathon 2027 · Hamburg/, {o:"cargonerds", rq:"Регистрация на Eventbrite, команда", d:"2 дня"}],
+  [/^Applied AI Hackathon · Paris/, {o:"Mistral (Proof of Value)", rq:"Заявка на Luma; студенты M1/M2 и выпускники, ~50 мест", d:"1 день"}],
+  [/^Voice Agent Hackathon · Edinburgh/, {o:"Rasa", rq:"Регистрация на Luma, команда/индивидуально", d:"1 вечер"}],
+  [/^Open-Source AI Hackathon 2026/, {o:"AIIC / The University of the West Indies", rq:"Команда 3–5, 18+, GitHub-репозиторий, README, демо до 3 минут", d:"25 дней + финал"}],
+  [/^Hackbridge × neXus/, {o:"Hackbridge × neXus", rq:"Заявка командой 2–4", d:"2 дня"}]
+];
+ROWS.forEach(e=>{
+  const f = INFO.find(([re])=>re.test(e.title));
+  Object.assign(e, {organizer:"Не указан", requirements:"См. сайт организатора", duration:"Не указана"}, f ? f[1] : {});
+});
+
+// ===== ТРЕКЕР КОМАНДЫ (localStorage) =====
+const TRACK_KEY = "hackTracker_v1";
+function loadTrack(){ try{ return JSON.parse(localStorage.getItem(TRACK_KEY)||"{}"); }catch(err){ return {}; } }
+let TRACK = loadTrack();
+function saveTrack(){ try{ localStorage.setItem(TRACK_KEY, JSON.stringify(TRACK)); }catch(err){} }
+function trOf(r){ return TRACK[r.title] || {}; }
+const DECISIONS = [["", "— не выбрано —"], ["go", "Идём"], ["think", "Думаем"], ["skip", "Пропускаем"]];
+const APPS = [["", "— не выбрано —"], ["none", "Не подан"], ["sent", "Подан"], ["wait", "Ждём ответ"], ["accepted", "Принят"], ["rejected", "Отклонён"]];
+const MEMBERS = ["Саша", "Даша", "Максим", "Лука"];
+
+// ===== ХЕЛПЕРЫ =====
+function esc(x){ return String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function costGroup(c){ const s=(c||"").toLowerCase(); if(s.includes("бесплатно")) return "free"; if(s.includes("платно")) return "paid"; return "unknown"; }
+function audGroups(a){
+  const s = a.toLowerCase(); const g = new Set();
+  if(/команд|соло|1–|1-|до 5|до 4|2–|3–5|2–6|до 6|3–8|1–4|3–5/.test(s)) g.add("team");
+  if(/студент|магистр|вузов|1–2 курс|14–30|18\+|школьник и студент|m1\/m2|выпускники/.test(s)) g.add("students");
+  if(/индивидуальн|соло/.test(s)) g.add("individual");
+  if(/школьник|7–12|secondary/.test(s)) g.add("school");
+  if(!g.size) g.add("team");
+  return [...g];
+}
+function isTravelCovered(r){
+  const s = r.travel || "";
+  return /перелёт и отель|оплата проезда|компенсация перелёта|поддержка путешествий|перелёт и проживание|перелёт до|проезд и проживание/i.test(s) && !/не оплач|не покрыва|за свой счёт/i.test(s);
+}
+function prizeRub(r){
+  const n = r.prizeSort||0; if(!n) return 0;
+  const s = r.prize||"";
+  if(s.includes("TT$")) return Math.round(n*12);
+  if(s.includes("₽")) return n;
+  if(s.includes("$")) return Math.round(n*80);
+  if(s.includes("€")) return Math.round(n*90);
+  if(s.includes("CHF")) return Math.round(n*95);
+  if(s.includes("SGD")) return Math.round(n*60);
+  if(s.includes("RMB") || s.includes("¥")) return Math.round(n*11);
+  if(s.includes("INR") || s.includes("₹")) return Math.round(n*0.9);
+  if(s.includes("THB")) return Math.round(n*2.3);
+  return 0;
+}
+function fmtRub(n){ return new Intl.NumberFormat("ru-RU").format(n) + " ₽"; }
+function daysLeft(r){
+  if(!r.deadlineSort || r.status==="closed" || !r.deadline || r.deadline==="—") return null;
+  const d = new Date(r.deadlineSort + "T23:59:59");
+  if(isNaN(d.getTime())) return null;
+  return Math.ceil((d - new Date()) / 86400000);
+}
+function tagsFor(r){
+  const t = [];
+  if(costGroup(r.cost)==="free") t.push("Бесплатно");
+  if(/онлайн/i.test(r.format)) t.push("Онлайн");
+  if(/офлайн/i.test(r.format)) t.push("Офлайн");
+  if(/гибрид/i.test(r.format)) t.push("Гибрид");
+  if(isTravelCovered(r)) t.push("С перелётом");
+  if(audGroups(r.audience).includes("students")) t.push("Студентам");
+  if(audGroups(r.audience).includes("team")) t.push("Командам");
+  if(/РФ не входит|не для взрослой|школьник/i.test(r.note)) t.push("Не для нас");
+  else t.push("РФ-ок");
+  return [...new Set(t)];
+}
+ROWS.forEach(r=>{ r.tags = tagsFor(r); });
+
+// ===== СОСТОЯНИЕ И ФИЛЬТРЫ =====
+const state = {q:"", cat:"", fmt:"", aud:"", lang:"", cost:"", status:"", sort:"status", dir:1, sortKey:null, quick:{}};
+function uniq(k){ return [...new Set(ROWS.map(r=>r[k]).filter(v=>v && v!=="—"))].sort((a,b)=>a.localeCompare(b,"ru")); }
+function fillSelect(id, key){ const el=document.getElementById(id); el.querySelectorAll("option:not(:first-child)").forEach(o=>o.remove()); uniq(key).forEach(v=>{ const o=document.createElement("option"); o.value=v; o.textContent=v; el.appendChild(o); }); }
+fillSelect("cat","category"); fillSelect("fmt","format"); fillSelect("lang","lang");
+const COST_OPTS = [["free","Бесплатно"],["paid","Платно"],["unknown","Не указана"]];
+{ const el=document.getElementById("cost"); COST_OPTS.forEach(([v,l])=>{ const o=document.createElement("option"); o.value=v; o.textContent=l; el.appendChild(o); }); }
+const AUD_GROUPS = [["team","Команда"],["students","Студенты"],["individual","Индивидуально"],["school","Школьники"]];
+{ const el=document.getElementById("aud"); AUD_GROUPS.forEach(([v,l])=>{ const o=document.createElement("option"); o.value=v; o.textContent=l; el.appendChild(o); }); }
+
+const QUICK = [
+  ["free","Бесплатно"], ["online","Онлайн"], ["travel","С перелётом"], ["students","Студентам"],
+  ["team","Командам"], ["open","Открыта регистрация"], ["mine","Мои (трекер)"], ["near","Дедлайн ≤ 14 дней"]
+];
+function quickOk(r,k){
+  if(k==="free") return costGroup(r.cost)==="free";
+  if(k==="online") return /онлайн/i.test(r.format);
+  if(k==="travel") return isTravelCovered(r);
+  if(k==="students") return audGroups(r.audience).includes("students");
+  if(k==="team") return audGroups(r.audience).includes("team");
+  if(k==="open") return r.status==="open";
+  if(k==="mine"){ const tr=trOf(r); return !!(tr.decision || tr.app); }
+  if(k==="near"){ const n=daysLeft(r); return n!==null && n>=0 && n<=14; }
+  return true;
+}
+
+function matches(r, override){
+  const s = {...state, ...(override||{})};
+  if(s.status && r.status !== s.status) return false;
+  if(s.cat && r.category !== s.cat) return false;
+  if(s.fmt && r.format !== s.fmt) return false;
+  if(s.aud && !audGroups(r.audience).includes(s.aud)) return false;
+  if(s.lang && r.lang !== s.lang) return false;
+  if(s.cost && costGroup(r.cost) !== s.cost) return false;
+  for(const [k,on] of Object.entries(state.quick||{})){ if(on && !quickOk(r,k)) return false; }
+  if(s.q){
+    const hay = [r.title,r.note,r.location,r.prize,r.prizeNote,r.audience,r.category,r.format,r.dates,r.lang,r.cost,r.team,r.travel,r.organizer,r.requirements,r.duration,(r.tags||[]).join(" ")].join(" ").toLowerCase();
+    if(!s.q.toLowerCase().split(/\s+/).every(w=>hay.includes(w))) return false;
+  }
+  return true;
+}
+
+function sortRows(rows){
+  const k = state.sortKey || state.sort;
+  const d = state.dir;
+  const statusOrder = v => (STATUS[v]?.order ?? 9);
+  return [...rows].sort((a,b)=>{
+    let c=0;
+    if(k==="status") c = statusOrder(a.status)-statusOrder(b.status) || (a.deadlineSort||"9999").localeCompare(b.deadlineSort||"9999");
+    else if(k==="deadline" || k==="dates") c = (a.deadlineSort||"9999").localeCompare(b.deadlineSort||"9999");
+    else if(k==="title") c = a.title.localeCompare(b.title,"ru");
+    else if(k==="format") c = a.format.localeCompare(b.format,"ru");
+    else if(k==="audience") c = a.audience.localeCompare(b.audience,"ru");
+    else if(k==="lang") c = a.lang.localeCompare(b.lang,"ru");
+    else if(k==="cost") c = costGroup(a.cost).localeCompare(costGroup(b.cost));
+    else if(k==="prize") c = (b.prizeSort||0)-(a.prizeSort||0);
+    return c*d;
+  });
+}
+
+// ===== КАЛЕНДАРЬ .ICS =====
+function downloadICS(r){
+  if(!r.deadlineSort){ alert("У события не указан точный дедлайн"); return; }
+  const dt = r.deadlineSort.replace(/-/g,"");
+  const clean = (x)=>String(x||"").replace(/[\r\n]+/g," ").replace(/[,;]/g," ").slice(0,240);
+  const lines = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//HackTable//RU","CALSCALE:GREGORIAN","BEGIN:VEVENT",
+    "UID:"+encodeURIComponent(r.title)+"@hack.contestprod.ru","DTSTAMP:"+dt+"T090000Z","DTSTART;VALUE=DATE:"+dt,"DTEND;VALUE=DATE:"+dt,
+    "SUMMARY:"+clean("Дедлайн: "+r.title),
+    "DESCRIPTION:"+clean(r.note+" | Приз: "+r.prize+" | Формат: "+r.format+", "+r.location),
+    "URL:"+(r.links&&r.links[0]?r.links[0].u:"https://hack.contestprod.ru/"),"END:VEVENT","END:VCALENDAR"];
+  const blob = new Blob([lines.join("\r\n")], {type:"text/calendar;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = r.title.replace(/[^\w\dа-яА-ЯёЁ -]/g,"").trim().slice(0,50).replace(/\s+/g,"_")+".ics";
+  document.body.appendChild(a); a.click();
+  setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 600);
+}
+
+function render(){
+  const rows = sortRows(ROWS.filter(r=>matches(r)));
+  const tbody = document.getElementById("tbody");
+  tbody.innerHTML = rows.map(r=>{
+    const st = STATUS[r.status];
+    const tr = trOf(r);
+    const rub = prizeRub(r);
+    const dl = daysLeft(r);
+    let cd = "";
+    if(dl !== null){
+      if(dl < 0) cd = `<div class="countdown over">дедлайн прошёл</div>`;
+      else if(dl === 0) cd = `<div class="countdown soon">сегодня последний день</div>`;
+      else cd = `<div class="countdown${dl<=14?" soon":""}">осталось ${dl} дн.</div>`;
+    }
+    const tags = (r.tags||[]).map(t=>`<span>${esc(t)}</span>`).join("");
+    let badge = "";
+    if(tr.decision || tr.app){
+      const dlab = (DECISIONS.find(x=>x[0]===tr.decision)||[])[1] || "";
+      const alab = (APPS.find(x=>x[0]===tr.app)||[])[1] || "";
+      badge = `<div><span class="track-badge ${tr.decision==="think"?"think":tr.decision==="skip"?"skip":""}">${esc(dlab)}${alab?" · "+esc(alab):""}${tr.priority?" · P"+esc(tr.priority):""}${tr.members&&tr.members.length?" · "+esc(tr.members.join(", ")):""}</span></div>`;
+    }
+    return `<tr>
+      <td>
+        <div class="t-title">${esc(r.title)}</div>
+        <div class="t-note">${esc(r.note)}</div>
+        <div class="t-meta">Организатор: ${esc(r.organizer)} · Длительность: ${esc(r.duration)}</div>
+        <div class="t-tags">${tags}</div>
+        ${badge}
+      </td>
+      <td data-label="Статус"><span class="badge ${st.cls}">${st.label}</span></td>
+      <td class="dates" data-label="Даты и дедлайн"><div><b>${esc(r.dates)}</b><div class="deadline">${r.deadline && r.deadline!=="—" ? "рег.: "+esc(r.deadline) : "дедлайн не указан"}</div>${cd}</div></td>
+      <td data-label="Формат и локация"><div><span class="tag">${esc(r.format)}</span><div class="loc">${esc(r.location)}</div><div class="travel">Покрытие: ${esc(r.travel)}</div></div></td>
+      <td data-label="Язык"><span class="lang">${esc(r.lang)}</span></td>
+      <td data-label="Кто может / команда"><div>${esc(r.audience)}<div class="muted" style="font-size:11.5px;margin-top:3px">Команда: ${esc(r.team)}</div></div></td>
+      <td data-label="Стоимость"><span class="cost">${esc(r.cost)}</span></td>
+      <td data-label="Приз"><div><div class="prize">${esc(r.prize)}</div>${rub?`<div class="prize-note">≈ ${fmtRub(rub)}</div>`:""}${r.prizeNote ? `<div class="prize-note">${esc(r.prizeNote)}</div>` : ""}</div></td>
+      <td class="links" data-label="Ссылки"><div>${(r.links||[]).map(l=>`<a href="${esc(l.u)}" target="_blank" rel="noopener noreferrer">${esc(l.l)} ↗</a>`).join("")}<button type="button" class="icsbtn" data-idx="${ROWS.indexOf(r)}">+ в календарь</button><br><button type="button" class="detailbtn" data-idx="${ROWS.indexOf(r)}">Все детали</button></div></td>
+    </tr>`;
+  }).join("");
+  document.getElementById("empty").style.display = rows.length ? "none" : "block";
+
+  const counts = {
+    total: ROWS.length,
+    open: ROWS.filter(r=>r.status==="open").length,
+    teamOpen: ROWS.filter(r=>r.status==="open" && audGroups(r.audience).includes("team")).length,
+    freeOpen: ROWS.filter(r=>r.status==="open" && costGroup(r.cost)==="free").length,
+    watch: ROWS.filter(r=>r.status==="watch").length
+  };
+  const statsEl = document.getElementById("stats");
+  if(statsEl) statsEl.innerHTML = `
+    <div class="stat"><b>${counts.open}</b><span>открыта регистрация</span></div>
+    <div class="stat"><b>${counts.teamOpen}</b><span>открыто для команд</span></div>
+    <div class="stat"><b>${counts.freeOpen}</b><span>бесплатных среди открытых</span></div>
+    <div class="stat"><b>${counts.watch}</b><span>ждём анонс</span></div>
+    <div class="stat"><b>${counts.total}</b><span>всего событий</span></div>`;
+
+  const box = document.getElementById("statusChips");
+  box.innerHTML = "";
+  const opts = [["", "Все"], ...Object.entries(STATUS).map(([k,v])=>[k,v.label])];
+  opts.forEach(([k,l])=>{
+    const n = ROWS.filter(r => matches(r, {status: k})).length;
+    const b = document.createElement("button");
+    b.type="button"; b.className="chip"+(state.status===k?" active":"");
+    b.innerHTML = `${l} <span class="cnt">${n}</span>`;
+    b.onclick = ()=>{ state.status = k; render(); };
+    box.appendChild(b);
+  });
+
+  const qbox = document.getElementById("quickChips");
+  if(qbox){
+    qbox.innerHTML = "";
+    QUICK.forEach(([k,l])=>{
+      const saved = state.quick;
+      state.quick = {...saved, [k]: true};
+      const n = ROWS.filter(r=>matches(r)).length;
+      state.quick = saved;
+      const b = document.createElement("button");
+      b.type="button"; b.className="qbtn"+(state.quick[k]?" active":"");
+      b.innerHTML = `${l}<span class="cnt">${n}</span>`;
+      b.onclick = ()=>{ state.quick = {...state.quick, [k]: !state.quick[k]}; render(); };
+      qbox.appendChild(b);
+    });
+  }
+
+  document.querySelectorAll("thead th[data-k]").forEach(th=>{
+    const arr = th.querySelector(".arr");
+    if(!arr) return;
+    const active = (state.sortKey===th.dataset.k) || (!state.sortKey && state.sort===th.dataset.k);
+    arr.textContent = active ? (state.dir>0 ? "▲" : "▼") : "";
+  });
+}
+
+function openModal(r){
+  const st = STATUS[r.status];
+  const m = document.getElementById("modal");
+  const links = (r.links||[]).map((l,i)=>`<a href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" class="${i?'ghost':''}">${esc(l.l)} ↗</a>`).join("");
+  const tr = trOf(r);
+  const rub = prizeRub(r);
+  const members = tr.members || [];
+  const tags = (r.tags||[]).map(t=>`<span>${esc(t)}</span>`).join("");
+  m.innerHTML = `
+    <button class="close" type="button" id="mclose" aria-label="Закрыть">×</button>
+    <h2>${esc(r.title)}</h2>
+    <span class="badge ${st.cls}">${st.label}</span>
+    <div class="m-grid">
+      <div class="m-cell"><div class="k">Даты</div><div class="v">${esc(r.dates)}</div></div>
+      <div class="m-cell"><div class="k">Дедлайн регистрации</div><div class="v">${esc(r.deadline)}</div></div>
+      <div class="m-cell"><div class="k">Формат</div><div class="v">${esc(r.format)}</div></div>
+      <div class="m-cell"><div class="k">Локация</div><div class="v">${esc(r.location)}</div></div>
+      <div class="m-cell"><div class="k">Язык</div><div class="v">${esc(r.lang)}</div></div>
+      <div class="m-cell"><div class="k">Стоимость участия</div><div class="v">${esc(r.cost)}</div></div>
+      <div class="m-cell"><div class="k">Кто может участвовать</div><div class="v">${esc(r.audience)}</div></div>
+      <div class="m-cell"><div class="k">Команда</div><div class="v">${esc(r.team)}</div></div>
+      <div class="m-cell"><div class="k">Приз</div><div class="v">${esc(r.prize)}${rub?`<div style="font-weight:400;color:#555;margin-top:3px">≈ ${fmtRub(rub)}</div>`:""}</div></div>
+      <div class="m-cell"><div class="k">Покрытие расходов</div><div class="v">${esc(r.travel)}</div></div>
+      <div class="m-cell"><div class="k">Организатор</div><div class="v">${esc(r.organizer)}</div></div>
+      <div class="m-cell"><div class="k">Длительность</div><div class="v">${esc(r.duration)}</div></div>
+      <div class="m-cell"><div class="k">Категория</div><div class="v">${esc(r.category)}</div></div>
+      <div class="m-cell"><div class="k">Призы: детали</div><div class="v">${esc(r.prizeNote || "не опубликованы")}</div></div>
+    </div>
+    <div class="m-block"><div class="k">Что нужно для заявки</div><div>${esc(r.requirements)}</div></div>
+    <div class="m-block"><div class="k">Описание и важные условия</div><div>${esc(r.note)}</div></div>
+    <div class="m-block"><div class="k">Теги</div><div class="t-tags">${tags}</div></div>
+    <div class="tracker">
+      <h3>Трекер команды</h3>
+      <div class="tr-grid">
+        <label>Решение<select id="trDecision">${DECISIONS.map(([v,l])=>`<option value="${v}" ${tr.decision===v?"selected":""}>${l}</option>`).join("")}</select></label>
+        <label>Статус заявки<select id="trApp">${APPS.map(([v,l])=>`<option value="${v}" ${tr.app===v?"selected":""}>${l}</option>`).join("")}</select></label>
+        <label>Приоритет<select id="trPriority"><option value="">—</option>${[1,2,3,4,5].map(n=>`<option value="${n}" ${String(tr.priority||"")===String(n)?"selected":""}>${n}${n===1?" — огонь":n===5?" — низкий":""}</option>`).join("")}</select></label>
+      </div>
+      <div class="tr-members">${MEMBERS.map(n=>`<label><input type="checkbox" value="${n}" ${members.includes(n)?"checked":""}> ${n}</label>`).join("")}</div>
+      <label class="tr-note">Заметка<textarea id="trNote" placeholder="Идея, что готовить, кто капитан…">${esc(tr.note||"")}</textarea></label>
+    </div>
+    <div class="m-links">${links}<a class="ghost" href="#" id="mIcs">+ в календарь (.ics)</a></div>
+  `;
+  document.getElementById("overlay").classList.add("show");
+  document.getElementById("mclose").onclick = closeModal;
+  const save = ()=>{
+    const cur = {...(TRACK[r.title]||{})};
+    cur.decision = document.getElementById("trDecision").value;
+    cur.app = document.getElementById("trApp").value;
+    cur.priority = document.getElementById("trPriority").value;
+    cur.note = document.getElementById("trNote").value;
+    cur.members = [...m.querySelectorAll(".tr-members input:checked")].map(x=>x.value);
+    TRACK[r.title] = cur; saveTrack(); render();
+  };
+  ["trDecision","trApp","trPriority"].forEach(id=>document.getElementById(id).addEventListener("change", save));
+  document.getElementById("trNote").addEventListener("input", save);
+  m.querySelectorAll(".tr-members input").forEach(cb=>cb.addEventListener("change", save));
+  document.getElementById("mIcs").addEventListener("click", (e)=>{ e.preventDefault(); downloadICS(r); });
+}
+function closeModal(){ document.getElementById("overlay").classList.remove("show"); render(); }
+
+document.getElementById("tbody").addEventListener("click", (e)=>{
+  const ics = e.target.closest(".icsbtn");
+  if(ics){ const r = ROWS[Number(ics.dataset.idx)]; if(r) downloadICS(r); return; }
+  const b = e.target.closest(".detailbtn");
+  if(!b) return;
+  const r = ROWS[Number(b.dataset.idx)];
+  if(r) openModal(r);
+});
+document.getElementById("overlay").addEventListener("click", (e)=>{ if(e.target.id==="overlay") closeModal(); });
+document.addEventListener("keydown", (e)=>{ if(e.key==="Escape") closeModal(); });
+
+document.getElementById("q").addEventListener("input", e=>{ state.q = e.target.value.trim(); render(); });
+document.getElementById("cat").addEventListener("change", e=>{ state.cat = e.target.value; render(); });
+document.getElementById("fmt").addEventListener("change", e=>{ state.fmt = e.target.value; render(); });
+document.getElementById("aud").addEventListener("change", e=>{ state.aud = e.target.value; render(); });
+document.getElementById("lang").addEventListener("change", e=>{ state.lang = e.target.value; render(); });
+document.getElementById("cost").addEventListener("change", e=>{ state.cost = e.target.value; render(); });
+document.getElementById("sort").addEventListener("change", e=>{ state.sort = e.target.value; state.sortKey=null; state.dir = 1; render(); });
+
+document.querySelectorAll("thead th[data-k]").forEach(th=>{
+  th.addEventListener("click", ()=>{
+    const k = th.dataset.k;
+    if(state.sortKey===k) state.dir *= -1;
+    else { state.sortKey = k; state.dir = 1; }
+    render();
+  });
+});
+
+render();
+
+// ===== ЕЖЕДНЕВНЫЕ АВТО-СОБЫТИЯ (auto_events.json, обновляется скриптом) =====
+function normTitle(s){ return String(s||"").toLowerCase().replace(/[^a-zа-яё0-9]/gi,""); }
+function mergeAuto(list){
+  if(!Array.isArray(list) || !list.length) return 0;
+  const known = ROWS.map(r=>normTitle(r.title));
+  let added = 0;
+  for(const e of list){
+    const k = normTitle(e.title);
+    if(!k) continue;
+    let dup = known.includes(k);
+    if(!dup && k.length > 18){
+      dup = known.some(t => t.length > 18 && (t.includes(k) || k.includes(t)));
+    }
+    if(dup) continue;
+    const row = {...e};
+    row.tags = tagsFor(row);
+    ROWS.push(row); known.push(k); added++;
+  }
+  if(added){
+    fillSelect("cat","category"); fillSelect("fmt","format"); fillSelect("lang","lang");
+    render();
+  }
+  return added;
+}
+fetch("auto_events.json?ts=" + Date.now(), {cache:"no-store"})
+  .then(r => r.ok ? r.json() : [])
+  .then(mergeAuto)
+  .catch(()=>{});
+</script>
+</body>
+</html>
